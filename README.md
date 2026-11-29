@@ -88,3 +88,17 @@ bible-kids-generator/
     ├── docx.umd.js             # Gerador local de Word (.docx)
     └── images/                 # Banco de ilustrações 3D Pixar e Lineworks de colorir
 ```
+
+---
+
+## 📜 Licença e uso comercial
+
+Este projeto é distribuído sob a **licença MIT** — ver `LICENSE`. Você pode
+usar, modificar, redistribuir e **usar comercialmente** (inclusive vender),
+mantendo o aviso de copyright e a licença.
+
+**Importante:** componentes de terceiros (Tailwind CSS, Lucide, Google Fonts,
+html2pdf.js/jsPDF/html2canvas/DOMPurify/core-js, docx.js) mantêm suas licenças
+originais; **textos bíblicos** seguem a licença da tradução usada; **imagens**
+exigem confirmação de procedência. Veja **`NOTICE.md`** e
+`assets/html2pdf.bundle.min.js.LICENSE.txt`.
