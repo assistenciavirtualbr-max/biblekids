@@ -1,36 +1,118 @@
-MIT License
+LICENÇA COMERCIAL BIBLEKIDS — USO ÚNICO (VENDA ÚNICA)
+End User License Agreement (EULA) — Single Sale
 
-Copyright (c) 2026 Fabio Alves
+Copyright (c) 2026 Fabio Alves. Todos os direitos reservados.
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+IMPORTANTE: Esta é uma licença proprietária de uso único. Ao comprar, baixar
+ou usar a Aplicação, você concorda com os termos abaixo. Se não concordar, não
+use a Aplicação. Este texto é um modelo informativo e NÃO substitui revisão
+por advogado; não é parecer jurídico.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+----------------------------------------------------------------------------
+PORTUGUÊS (PT-BR)
+----------------------------------------------------------------------------
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. DEFINIÇÕES
+   - "Aplicação" ou "BibleKids": o software, código-fonte, arquivos, dados,
+     textos e conteúdo ORIGINAL de Fabio Alves incluídos neste pacote
+     (index.html, data/, assets/, documentação própria, etc.).
+   - "Licenciante": Fabio Alves, titular dos direitos autorais do conteúdo
+     original.
+   - "Licenciado" ou "Você": pessoa física ou jurídica que adquire UMA cópia
+     da Aplicação (a "venda única").
+   - "Materiais Gerados": aulas, PDFs, DOCX e outros arquivos que Você produz
+     usando a Aplicação.
+   - "Componentes de Terceiros": bibliotecas, fontes, ícones, textos bíblicos
+     e imagens de terceiros listados em NOTICE.md.
 
----
+2. CONCESSÃO DE LICENÇA (VENDA ÚNICA)
+   Mediante pagamento único, o Licenciante concede a Você uma licença:
+   (a) NÃO EXCLUSIVA, NÃO TRANSFERÍVEL e PERPÉTUA (sem mensalidade/assinatura);
+   (b) para instalar, executar e usar a Aplicação em seus próprios dispositivos
+       e, se Você for pessoa jurídica, pelos seus usuários internos autorizados,
+       conforme o número de licenças adquiridas;
+   (c) para USO PESSOAL e USO COMERCIAL da Aplicação e dos Materiais Gerados,
+       inclusive venda dos materiais que Você criar;
+   (d) incluindo acesso ao código-fonte incluído APENAS para sua própria
+       instalação, manutenção e personalização interna.
+   Cada cópia vendida concede direitos a UM Licenciado; não há sublicenciamento.
 
-Escopo / Scope:
-- Esta licença (MIT) cobre o código-fonte e o conteúdo ORIGINAL de Fabio Alves
-  neste repositório (inclusive para uso comercial).
-- Componentes de terceiros (Tailwind CSS, Lucide, Google Fonts, html2pdf.js,
-  jsPDF, html2canvas, DOMPurify, core-js, canvg, docx.js e outros) mantêm as
-  licenças originais dos respectivos autores. Veja NOTICE.md e os arquivos de
-  licença preservados em assets/.
-- Textos bíblicos (versículos) NÃO são cobertos por esta licença. As traduções
-  bíblicas pertencem aos seus detentores de direitos; verifique a licença da
-  tradução usada em cada idioma antes de uso comercial. Veja NOTICE.md.
-- Imagens em assets/images/ e assets/images_nao_usadas/ NÃO são cobertas por
-  esta licença até confirmação de procedência. Veja NOTICE.md.
+3. RESTRIÇÕES (o que Você NÃO pode fazer)
+   Você NÃO pode, total ou parcialmente:
+   (a) REVENDER, revender em assinatura, redistribuir, compartilhar, publicar,
+       sublicenciar ou disponibilizar a Aplicação ou seu código-fonte a terceiros;
+   (b) disponibilizar a Aplicação como serviço hospedado/SaaS para terceiros
+       cobrando pelo acesso à própria Aplicação, ou incluí-la em outro produto
+       para redistribuição;
+   (c) criar e vender produto concorrente baseado na Aplicação;
+   (d) remover, ocultar ou alterar avisos de copyright, de licença ou de
+       procedência (inclusive NOTICE.md e licenças de Componentes de Terceiros);
+   (e) usar a Aplicação de forma ilegal ou para infringir direitos de terceiros;
+   (f) transferir esta licença sem autorização do Licenciante.
+   Você pode modificar a Aplicação para uso próprio, mas não pode redistribuir
+   a versão modificada nem vendê-la como produto separado.
+
+4. COMPONENTES DE TERCEIROS, TEXTOS BÍBLICOS E IMAGENS
+   Esta licença cobre SOMENTE o conteúdo original do Licenciante. NÃO cobre:
+   - Componentes de Terceiros, que mantêm suas próprias licenças (MIT, ISC,
+     SIL OFL, Apache-2.0/MPL-2.0 dual, etc.); ver NOTICE.md e os arquivos de
+     licença preservados em assets/. Suas obrigações para com esses componentes
+     permanecem; esta EULA não as reduz nem as elimina;
+   - TEXTOS BÍBLICOS/versículos, que seguem a licença da tradução usada em cada
+     idioma (algumas traduções proíbem uso comercial; outras exigem atribuição).
+     A responsabilidade por cumprir a licença da tradução é do Licenciado;
+   - IMAGENS/arte (assets/images/, etc.), conforme a procedência de cada arquivo
+     (geração por IA, domínio público, própria), descrita em NOTICE.md;
+   - Nome e marca "BibleKids", logotipo e demais marcas.
+   O Licenciante declara licenciar apenas o que detém direitos; confirme
+   procedência de terceiros antes de uso comercial.
+
+5. MATERIAIS GERADOS
+   Os Materiais Gerados por Você (aulas, PDF/DOCX, imagens exportadas) são seus,
+   sujeitos aos termos dos Componentes de Terceiros, textos bíblicos e imagens
+   nela contidos, e a esta licença para a parte original da Aplicação. O uso
+   comercial dos Materiais Gerados é permitido, mas NÃO concede direito de
+   redistribuir a própria Aplicação.
+
+6. PROPRIEDADE
+   A Aplicação é licenciada, não vendida. Todos os direitos não concedidos
+   expressamente permanecem com o Licenciante. Nada nesta licença transfere
+   titularidade.
+
+7. ISENÇÃO DE GARANTIAS
+   A Aplicação é fornecida "NO ESTADO EM QUE SE ENCONTRA" ("AS IS"), SEM
+   GARANTIAS DE QUALQUER TIPO, expressas ou implícitas, incluindo comerciabilidade,
+   adequação a finalidade específica e não violação. O Licenciante não garante
+   que a Aplicação será ininterrupta, livre de erros, ou que o conteúdo bíblico/
+   imagens esteja livre de direitos de terceiros.
+
+8. LIMITAÇÃO DE RESPONSABILIDADE
+   Na máxima extensão permitida por lei, o Licenciante não responde por danos
+   indiretos, lucros cessantes, perda de dados ou danos consequenciais. A
+   responsabilidade total do Licenciante, se houver, fica limitada ao valor pago
+   pela licença. Nada exclui responsabilidade que não possa ser excluída por lei.
+
+9. RESCISÃO
+   Esta licença é rescindida automaticamente se Você violar qualquer termo. Na
+   rescisão, Você deve parar de usar a Aplicação e destruir as cópias; o
+   Licenciante pode, a seu critério, restabelecer a licença.
+
+10. DISPOSIÇÕES GERAIS
+   Este contrato é regido pelas leis da República Federativa do Brasil, sem
+   prejuízo de normas de proteção ao consumidor aplicáveis. Se qualquer cláusula
+   for inválida, as demais permanecem em vigor. Este texto não é parecer jurídico.
+
+----------------------------------------------------------------------------
+ENGLISH (SUMMARY — see Portuguese text above for controlling terms)
+----------------------------------------------------------------------------
+Single-sale proprietary license. Upon one-time payment, Licensor grants You a
+non-exclusive, non-transferable, perpetual license to install and use BibleKids
+and create and commercially use Outputs, on the number of licenses purchased.
+You may not resell, redistribute, sublicense, share source, offer it as a
+hosted/SaaS service for resale, create a competing product, or remove notices.
+This license covers ONLY original content of Fabio Alves; Third-Party Components
+retain their own licenses; Bible texts follow each translation's license;
+images follow their provenance (see NOTICE.md); trademarks are not granted.
+Provided "AS IS" without warranties; liability limited to amount paid; license
+terminates on breach. Not legal advice; have an attorney review final terms.

@@ -91,14 +91,18 @@ bible-kids-generator/
 
 ---
 
-## 📜 Licença e uso comercial
+## 📜 Licença e uso comercial (venda única)
 
-Este projeto é distribuído sob a **licença MIT** — ver `LICENSE`. Você pode
-usar, modificar, redistribuir e **usar comercialmente** (inclusive vender),
-mantendo o aviso de copyright e a licença.
+Este projeto é distribuído sob uma **licença comercial proprietária de uso
+único** — ver `LICENSE`. O comprador paga uma vez, baixa e **usa pessoal e
+comercialmente**, incluindo os materiais gerados, mas **não pode revender,
+redistribuir, sublicenciar nem disponibilizar a Aplicação/código-fonte** a
+terceiros. A licença cobre somente o conteúdo original; componentes de
+terceiros, textos bíblicos e imagens têm termos próprios.
 
 **Importante:** componentes de terceiros (Tailwind CSS, Lucide, Google Fonts,
 html2pdf.js/jsPDF/html2canvas/DOMPurify/core-js, docx.js) mantêm suas licenças
 originais; **textos bíblicos** seguem a licença da tradução usada; **imagens**
-exigem confirmação de procedência. Veja **`NOTICE.md`** e
-`assets/html2pdf.bundle.min.js.LICENSE.txt`.
+exigem confirmação de procedência; **nome/logo** não são concedidos. Veja
+**`NOTICE.md`** e `assets/html2pdf.bundle.min.js.LICENSE.txt`. Não é parecer
+jurídico; revise a EULA final com advogado.

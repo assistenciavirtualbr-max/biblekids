@@ -1,12 +1,15 @@
 # NOTICE — Componentes de terceiros e procedência de conteúdo
 
-Este projeto (**BibleKids**) é liberado sob a licença **MIT** (ver `LICENSE`)
-para o código e conteúdo original de Fabio Alves, **inclusive para uso
-comercial**.
+Este projeto (**BibleKids**) é distribuído sob uma **licença comercial
+proprietária de uso único (venda única)** — ver `LICENSE` — para o **código e
+conteúdo original** de Fabio Alves. O comprador adquire uma licença para **uso
+pessoal e comercial**, **não podendo revender, redistribuir ou sublicenciar** a
+Aplicação nem seu código-fonte.
 
-Porém, componentes de terceiros e materiais de procedência externa **não** são
-cobertos pela licença MIT deste projeto e mantêm seus próprios termos. Revise
-cada item antes de vender ou redistribuir o projeto comercialmente.
+Porém, esta licença comercial **não cobre** componentes de terceiros nem
+materiais de procedência externa; estes **não** são relicenciados e mantêm seus
+próprios termos. Revise cada item abaixo antes de vender ou redistribuir o
+projeto comercialmente.
 
 > Isto não é parecer jurídico. Para uso comercial sério, confirme cada item
 > abaixo com as fontes originais (e, se necessário, com um advogado).
@@ -55,7 +58,7 @@ O projeto exibe e incorpora **textos bíblicos** (versículos, histórias e
 citações) nos 4 idiomas (pt, en, es, fr), em `index.html`, `data/` e nos
 arquivos gerados (PDF/DOCX).
 
-**A licença MIT deste projeto NÃO cobre os textos bíblicos.** Traduções bíblicas
+**A licença comercial deste projeto NÃO cobre os textos bíblicos.** Traduções bíblicas
 podem ser:
 - **Domínio público** (uso comercial livre), ou
 - **Protegidas por direitos autorais** pela sociedade bíblica/editora
@@ -76,12 +79,12 @@ domínio público, por exemplo:
 
 Adicione ao `NOTICE`/cartela de impressão a **atribuição exigida** pela
 tradução escolhida. Os **enunciados pedagógicos, narrativas e quizzes** escritos
-por Fabio Alves são conteúdo original e seguem a licença MIT; o **texto literal
-dos versículos** segue a licença da tradução.
+por Fabio Alves são conteúdo original e seguem a licença comercial deste
+projeto; o **texto literal dos versículos** segue a licença da tradução.
 
 ## 4. Imagens e arte — VERIFICAR PROCEDÊNCIA ANTES DE USO COMERCIAL
 
-A licença MIT **não** recobre automaticamente `assets/images/`,
+A licença comercial deste projeto **não** recobre automaticamente `assets/images/`,
 `assets/images_nao_usadas/`, `assets/images.zip`, `assets/images/NOVAS IMAGENS/`
 nem `assets/biblekids_logo.ico`. Procedência encontrada:
 
@@ -109,11 +112,11 @@ comprovantes.
 
 `Manual_Aulas_Escola_Biblica_Infantil.docx` e
 `Projeto_Gerador_Aulas_Biblicas_Antigravity.docx` são manuais produzidos no
-projeto; trate-os como conteúdo original sujeito à licença MIT, salvo
-menção contrária dentro dos arquivos.
+projeto; trate-os como conteúdo original sujeito à licença comercial deste
+projeto, salvo menção contrária dentro dos arquivos.
 
 ## 6. Nome e marca
 
-A licença de código não concede direito sobre o nome **"BibleKids"**, logotipo
+A licença comercial de código não concede direito sobre o nome **"BibleKids"**, logotipo
 ou marcas de terceiros citadas. Verifique registros antes de uso comercial de
 marca.
