@@ -3,6 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- PWA / cara de app -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" href="assets/biblekids_logo.ico">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="BibleKids">
+  <meta name="mobile-web-app-capable" content="yes">
   <title>BibleKids Studio • Gerador de Aula Bíblica em 1 Clique</title>
   
   <!-- Tailwind CSS -->
@@ -162,28 +171,31 @@
       #folha-4 {
         display: flex !important;
         flex-direction: column !important;
+      #folha-4, #folha-5 {
+        display: flex !important;
+        flex-direction: column !important;
         justify-content: space-between !important;
         gap: 16px !important;
         min-height: 285mm !important;
         box-sizing: border-box !important;
       }
-      #folha-4 .folha4-obs-container {
-        flex: 1 1 0 !important;
+      #folha-5 .folha4-obs-container {
+        flex: 1 1 auto !important;
         display: flex !important;
         flex-direction: column !important;
-        justify-content: space-between !important;
+        gap: 10px !important;
         min-height: 0 !important;
       }
-      #folha-4 .folha4-obs-card {
-        flex: 1 1 0 !important;
+      #folha-5 .folha4-obs-card {
+        flex: 1 1 auto !important;
         display: flex !important;
         flex-direction: column !important;
-        justify-content: space-between !important;
+        gap: 14px !important;
         min-height: 0 !important;
       }
-      #folha-4 textarea.folha4-textarea {
-        flex: 1 1 0 !important;
-        min-height: 180px !important;
+      #folha-5 textarea.folha4-textarea {
+        flex: 1 1 auto !important;
+        min-height: 260px !important;
       }
     }
 
@@ -381,24 +393,24 @@
         overflow: hidden !important;
         background: white !important;
       }
-      #folha-4 .folha4-obs-container {
-        flex: 1 1 0 !important;
+      #folha-5 .folha4-obs-container {
+        flex: 1 1 auto !important;
         display: flex !important;
         flex-direction: column !important;
-        justify-content: space-between !important;
+        gap: 3mm !important;
         min-height: 0 !important;
       }
-      #folha-4 .folha4-obs-card {
-        flex: 1 1 0 !important;
+      #folha-5 .folha4-obs-card {
+        flex: 1 1 auto !important;
         display: flex !important;
         flex-direction: column !important;
-        justify-content: space-between !important;
+        gap: 3.5mm !important;
         min-height: 0 !important;
-        padding: 3mm 4mm !important;
+        padding: 4mm !important;
       }
-      #folha-4 textarea.folha4-textarea {
-        flex: 1 1 0 !important;
-        min-height: 48mm !important;
+      #folha-5 textarea.folha4-textarea {
+        flex: 1 1 auto !important;
+        min-height: 60mm !important;
         font-size: 8.5pt !important;
         line-height: 1.35 !important;
       }
@@ -470,7 +482,7 @@
             <span class="w-8 h-8 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-sm font-black shadow-inner">📚</span>
             <div>
               <h2 class="font-display font-black text-sm text-slate-900 leading-tight">Títulos Prontos</h2>
-              <span class="text-[10px] text-slate-400 font-bold">12 Lições em 3 Folhas A4</span>
+              <span class="text-[10px] text-slate-400 font-bold">22 Lições em 5 Folhas A4</span>
             </div>
           </div>
           <span class="text-[9px] font-black uppercase tracking-wider bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">
@@ -496,7 +508,7 @@
         </div>
 
         <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500 font-semibold">
-          <span id="contador-titulos-sidebar">12 lições prontas</span>
+          <span id="contador-titulos-sidebar">22 lições prontas</span>
           <span class="text-indigo-600 font-bold flex items-center gap-1">
             <i data-lucide="sparkles" class="w-3 h-3"></i> 3 Folhas A4
           </span>
@@ -514,17 +526,27 @@
 
       <div class="space-y-1">
         <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-600 flex items-center gap-1.5">
-          <i data-lucide="sparkles" class="w-4 h-4"></i> Criador Inteligente de Aulas
+          <i data-lucide="book-open" class="w-4 h-4"></i> História Selecionada
         </span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">
-          Crie Toda a Sua Aula com <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">Apenas 1 Comando</span>
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-500">
-          Digite a história, versículo ou palavra bíblica. O sistema gera a história, ilustração colorida, caça-palavras, quiz, aplicação, atividades e gabarito na hora!
-        </p>
+        <div class="rounded-2xl border-2 border-indigo-100 bg-slate-50 p-4">
+          <h2 id="atual-titulo" class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">Davi e o Gigante Golias</h2>
+          <p class="mt-1 text-sm font-semibold text-indigo-700">Referência da história: <span id="atual-referencia">1 Samuel 17</span></p>
+          <p class="mt-2 text-[11px] font-bold uppercase tracking-wider text-slate-500">Versículo para memorizar</p>
+          <blockquote id="atual-versiculo" class="mt-1 text-sm italic text-slate-700 border-l-4 border-indigo-300 pl-3"></blockquote>
+          <p class="mt-1 text-xs font-semibold text-slate-500">Referência do versículo: <span id="atual-versiculo-ref"></span></p>
+          <p class="mt-1 text-[10px] text-slate-400">Tradução a verificar; não é NVI; Almeida 1911 (PD) aplicado no versículo; verificado=false.</p>
+          <div class="mt-2 flex items-center gap-2">
+            <label for="translation-select" class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Versão (domínio público)</label>
+            <select id="translation-select" onchange="setTranslation(this.value)" class="text-[11px] rounded-lg border border-slate-200 bg-white px-2 py-1">
+              <option value="almeida1911" selected>João Ferreira de Almeida 1911</option>
+            </select>
+          </div>
+          <p class="mt-1 text-[10px] text-slate-400" id="translation-status">Almeida 1911 (PD): Bíblia inteira carregada; verificado=false.</p>
+        </div>
+        <p class="text-xs text-slate-500">Escolha uma história na lista ao lado. Catálogo curado (100+); sem gerar história ou imagem nova.</p>
       </div>
 
-      <form id="form-generator" onsubmit="gerarAulaComandoUnico(event)" class="space-y-4 pt-2">
+      <form id="form-generator" onsubmit="gerarAulaComandoUnico(event)" class="hidden space-y-4 pt-2" aria-hidden="true">
         
         <!-- LINHA 1: INPUT DO TEMA / VERSÍCULO -->
         <div class="relative">
@@ -603,21 +625,9 @@
         <span class="text-xs font-bold text-slate-700" id="status-aula">Aula pronta para aplicação!</span>
       </div>
       <div class="flex flex-wrap items-center gap-2">
-        <button onclick="imprimirTodasFolhas()" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-black flex items-center gap-1.5 shadow transition ring-2 ring-slate-900/10">
-          <i data-lucide="printer" class="w-4 h-4 text-emerald-400"></i> Imprimir Tudo (1 Folha por Página A4)
-        </button>
-        <button type="button" onclick="imprimirFolha('folha-1')" title="Imprimir somente a Folha 1 (Palavra & História)" class="px-2.5 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-bold flex items-center gap-1 transition">
-          <i data-lucide="printer" class="w-3.5 h-3.5 text-indigo-600"></i> Folha 1 (Palavra & História)
-        </button>
-        <button type="button" onclick="imprimirFolha('folha-2')" title="Imprimir somente a Folha 2 (Colorir, Caça-Palavras & Quiz)" class="px-2.5 py-1.5 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-800 border border-purple-200 text-xs font-bold flex items-center gap-1 transition">
-          <i data-lucide="printer" class="w-3.5 h-3.5 text-purple-600"></i> Folha 2 (Colorir, Caça & Quiz)
-        </button>
-        <button type="button" onclick="imprimirFolha('folha-3')" title="Imprimir somente a Folha 3 (Storyboard & Aplicação)" class="px-2.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 text-xs font-bold flex items-center gap-1 transition">
-          <i data-lucide="printer" class="w-3.5 h-3.5 text-amber-700"></i> Folha 3 (Storyboard & Aplicação)
-        </button>
-        <button type="button" onclick="imprimirFolha('folha-4')" title="Imprimir somente a Folha 4 (Gabarito Oficial do Educador)" class="px-2.5 py-1.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-800 border border-slate-200 text-xs font-bold flex items-center gap-1 transition">
-          <i data-lucide="key" class="w-3.5 h-3.5 text-amber-600"></i> Folha 4 (Gabarito)
-        </button>
+        <button onclick="imprimirTodasFolhas()" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-black flex items-center gap-1.5 shadow transition"><i data-lucide="printer" class="w-4 h-4 text-emerald-400"></i> Imprimir tudo</button>
+        <button type="button" onclick="imprimirGrupo(['folha-2','folha-3'])" class="px-3 py-2 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-800 border border-purple-200 text-xs font-bold flex items-center gap-1"><i data-lucide="printer" class="w-3.5 h-3.5"></i> Imprimir atividades</button>
+        <button type="button" onclick="imprimirGrupo(['folha-4','folha-5','folha-extra'])" class="px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 text-xs font-bold flex items-center gap-1"><i data-lucide="key" class="w-3.5 h-3.5"></i> Imprimir material do professor</button>
         <button onclick="copiarTextoAula()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300 text-xs font-bold flex items-center gap-1 transition">
           <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copiar Texto
         </button>
@@ -864,6 +874,7 @@
           </div>
           
           <div class="space-y-2 flex-1 flex flex-col justify-center">
+            <div id="activities-list" class="grid grid-cols-1 md:grid-cols-2 gap-2 mt-2"></div>
             <p id="weekly-challenge" class="text-xs sm:text-sm text-emerald-950 font-medium leading-relaxed bg-white/70 p-3 rounded-xl border border-emerald-100">
               <!-- Inserido dinamicamente via JS -->
             </p>
@@ -886,6 +897,33 @@
 
       </section>
 
+      
+
+  
+      <!-- FOLHA EXTRA: LABIRINTO BÍBLICO + LIGUE OS CAMINHOS -->
+      <section id="folha-extra" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm print-page flex flex-col gap-3 print-break">
+        <div class="border-b border-slate-200 pb-2.5 shrink-0 flex items-center justify-between">
+          <div>
+            <h3 class="font-display font-black text-lg text-slate-900">🧩 Folha Extra • Crianças 1 a 11 anos</h3>
+            <p class="text-xs text-slate-500">Atividades visuais para colorir e resolver, adaptadas à mensagem desta história.</p>
+          </div>
+          <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">Para Imprimir</span>
+        </div>
+        <div class="grid grid-cols-1 gap-3 flex-1 min-h-0">
+          <!-- 1. LABIRINTO BÍBLICO -->
+          <div class="border-2 border-slate-200 rounded-2xl p-3 flex flex-col">
+            <p class="text-xs font-black text-slate-800 uppercase tracking-wider mb-1.5">1. Labirinto Bíblico — Encontre o caminho certo</p>
+            <div id="maze-container" class="w-full flex-1 flex items-center justify-center"></div>
+          </div>
+          <!-- 2. LIGUE OS CAMINHOS -->
+          <div class="border-2 border-slate-200 rounded-2xl p-3 flex flex-col">
+            <p class="text-xs font-black text-slate-800 uppercase tracking-wider mb-1.5">2. Ligue os Caminhos — Ligue cada pergunta à sua resposta</p>
+            <div id="paths-container" class="w-full flex-1 flex items-center justify-center"></div>
+          </div>
+        </div>
+      </section>
+
+
       <!-- FOLHA 4: GABARITO EXCLUSIVO DO PROFESSOR -->
       <section id="folha-4" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm print-page space-y-5 print-break folha-professor-area">
         
@@ -896,9 +934,9 @@
             </div>
             <div>
               <h3 class="font-display font-black text-lg sm:text-xl text-slate-900 leading-tight">
-                Folha do Professor • Gabarito Oficial
+                Folha do Professor • Aplicações e Gabaritos
               </h3>
-              <p class="text-xs text-slate-500 font-medium">Respostas do Quiz e coordenadas das palavras no Caça-Palavras</p>
+              <p class="text-xs text-slate-500 font-medium">Aplicações por faixa etária e respostas das atividades</p>
             </div>
           </div>
           <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[11px] font-bold">
@@ -906,6 +944,12 @@
           </span>
         </div>
 
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+          <div class="rounded-xl border border-emerald-200 bg-emerald-50/50 p-3"><h4 class="font-black text-xs text-emerald-800 mb-1">Aplicação • 1 a 3 anos</h4><div id="aplicacao-1-3" class="text-xs text-slate-700">Apresente uma atitude simples e concreta relacionada à mensagem, com gestos, repetição e participação acompanhada.</div></div>
+          <div class="rounded-xl border border-sky-200 bg-sky-50/50 p-3"><h4 class="font-black text-xs text-sky-800 mb-1">Aplicação • 4 a 5 anos</h4><div id="aplicacao-4-5" class="text-xs text-slate-700">Relacione o ensinamento bíblico a situações do cotidiano, incentivando pequenas atitudes práticas.</div></div>
+          <div class="rounded-xl border border-indigo-200 bg-indigo-50/50 p-3"><h4 class="font-black text-xs text-indigo-800 mb-1">Aplicação • 6 a 11 anos</h4><div id="aplicacao-6-11" class="text-xs text-slate-700">Estimule reflexão, escolhas e atitudes concretas na família, na escola e na convivência.</div></div>
+          <div class="rounded-xl border border-violet-200 bg-violet-50/50 p-3"><h4 class="font-black text-xs text-violet-800 mb-1">Adaptações • Crianças atípicas</h4><div id="aplicacao-atipicas" class="text-xs text-slate-700">Ofereça instruções claras, recursos visuais, tempo flexível e diferentes formas de participação, respeitando as necessidades individuais.</div></div>
+        </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
           
           <!-- Gabarito do Quiz -->
@@ -928,69 +972,99 @@
             </div>
           </div>
 
+          <!-- Gabarito das Atividades Extras (Labirinto & Ligue os Caminhos) -->
+          <div class="space-y-2">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+              <i data-lucide="puzzle" class="w-4 h-4 text-purple-600"></i> Gabarito da Folha Extra (Labirinto & Ligue os Caminhos):
+            </h4>
+            <div id="gabarito-extra" class="p-3 rounded-xl bg-purple-50/70 border border-purple-200 text-xs text-slate-700 space-y-1">
+            </div>
+          </div>
+
+        </div>
+
+
+
+      <!-- FOLHA 5: OBSERVAÇÕES GERAIS DO PROFESSOR -->
+      <section id="folha-5" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm print-page flex flex-col gap-4 print-break folha-professor-area">
+        <div class="border-b border-slate-200 pb-3 shrink-0">
+          <h3 class="font-display font-black text-lg text-slate-900">Folha do Professor • Observações Gerais</h3>
+          <p class="text-xs text-slate-500">Diário do educador e acompanhamento da turma</p>
         </div>
 
         <!-- CAMPO DE OBSERVAÇÕES GERAIS PARA O PROFESSOR (EXPANDIDO ATÉ O FIM DA FOLHA) -->
-        <div class="folha4-obs-container pt-3.5 border-t border-slate-200 flex-1 flex flex-col justify-between space-y-2.5 min-h-0">
-          <div class="flex items-center justify-between">
+        <div class="folha4-obs-container flex-1 flex flex-col gap-3 min-h-0">
+          <div class="flex flex-wrap items-center justify-between gap-2 shrink-0">
             <h4 class="text-xs font-black uppercase tracking-wider text-slate-800 flex items-center gap-1.5">
-              <i data-lucide="clipboard-pen-line" class="w-4 h-4 text-amber-600"></i> Observações Gerais & Diário do Educador:
+              <i data-lucide="clipboard-pen-line" class="w-4 h-4 text-amber-600"></i> Observações Gerais &amp; Diário do Educador:
             </h4>
             <span class="text-[10px] text-slate-400 font-semibold italic">Registro pedagógico, frequência, orações e avaliação da aula</span>
           </div>
 
-          <div class="folha4-obs-card bg-amber-50/40 rounded-2xl border border-amber-200/90 p-3 sm:p-4 flex-1 flex flex-col justify-between space-y-2.5 min-h-0 shadow-xs">
+          <div class="folha4-obs-card bg-amber-50/40 rounded-2xl border border-amber-200/90 p-4 flex-1 flex flex-col gap-4 min-h-0 shadow-xs">
             
             <!-- Linha 1: Metadados da Aula -->
-            <div class="grid grid-cols-1 sm:grid-cols-4 gap-2 text-xs">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs shrink-0">
               <div>
                 <label class="block font-bold text-slate-700 text-[11px] mb-1">📅 Data da Aula:</label>
-                <input type="text" placeholder="Ex: 24/11/2026" class="w-full bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-2xs">
+                <input type="text" placeholder="Ex: 24/11/2026" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-2xs">
               </div>
               <div>
                 <label class="block font-bold text-slate-700 text-[11px] mb-1">👥 Turma / Crianças:</label>
-                <input type="text" placeholder="Ex: Maternal (15 presentes)" class="w-full bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-2xs">
+                <input type="text" placeholder="Ex: Maternal (15 presentes)" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-2xs">
               </div>
               <div>
                 <label class="block font-bold text-slate-700 text-[11px] mb-1">⭐ Dinâmica Utilizada:</label>
-                <input type="text" placeholder="Ex: Dramatização e oração" class="w-full bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-2xs">
+                <input type="text" placeholder="Ex: Dramatização e oração" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-2xs">
               </div>
-              <div>
-                <label class="block font-bold text-slate-700 text-[11px] mb-1">❤️ Nível de Engajamento:</label>
-                <div class="flex items-center gap-1 pt-0.5 text-slate-600 text-[11px]">
-                  <span class="px-2 py-1 bg-white border border-slate-200 rounded-lg text-[10px] font-bold text-slate-700">[ ] Alto</span>
-                  <span class="px-2 py-1 bg-white border border-slate-200 rounded-lg text-[10px] font-bold text-slate-700">[ ] Médio</span>
-                  <span class="px-2 py-1 bg-white border border-slate-200 rounded-lg text-[10px] font-bold text-slate-700">[ ] Atenção</span>
-                </div>
+            </div>
+
+            <!-- Linha 1b: Nível de Engajamento -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-amber-200/60 shrink-0">
+              <span class="font-bold text-slate-700 text-[11px]">❤️ Nível de Engajamento da Turma:</span>
+              <div class="flex flex-wrap items-center gap-2 text-slate-600 text-[11px]">
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-[11px] font-bold text-slate-700 cursor-pointer hover:border-amber-400">
+                  <input type="checkbox" class="accent-amber-500 rounded"> Alto
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-[11px] font-bold text-slate-700 cursor-pointer hover:border-amber-400">
+                  <input type="checkbox" class="accent-amber-500 rounded"> Médio
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-[11px] font-bold text-slate-700 cursor-pointer hover:border-amber-400">
+                  <input type="checkbox" class="accent-amber-500 rounded"> Atenção
+                </label>
               </div>
             </div>
 
             <!-- Linha 2: Área de Texto Ampla para Anotações da Turma (Expande até o fim) -->
-            <div class="flex-1 flex flex-col min-h-0 space-y-1">
-              <label class="block font-bold text-slate-700 text-[11px]">📝 Anotações Didáticas, Testemunhos e Avaliação da Aula:</label>
-              <textarea placeholder="Escreva aqui observações sobre a participação das crianças, pedidos de oração da turma, pontos para reforçar na próxima semana, crianças que precisaram de apoio ou anotações didáticas..." class="folha4-textarea w-full flex-1 min-h-[140px] sm:min-h-[170px] bg-white border border-slate-200 rounded-xl p-3 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-2xs leading-relaxed resize-none"></textarea>
+            <div class="flex-1 flex flex-col min-h-[240px] gap-1.5">
+              <label class="block font-bold text-slate-700 text-[11px] shrink-0">📝 Anotações Didáticas, Testemunhos e Avaliação da Aula:</label>
+              <textarea placeholder="Escreva aqui observações sobre a participação das crianças, pedidos de oração da turma, pontos para reforçar na próxima semana, crianças que precisaram de apoio ou anotações didáticas..." class="folha4-textarea w-full flex-1 min-h-[220px] bg-white border border-slate-200 rounded-xl p-3.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-2xs leading-relaxed resize-none"></textarea>
             </div>
 
             <!-- Linha 3: Checklist Prático do Educador (Fim da Folha) -->
-            <div class="pt-2 border-t border-amber-200/70 flex flex-wrap items-center justify-between gap-2 text-[11px]">
-              <span class="font-bold text-slate-700 flex items-center gap-1">
+            <div class="pt-3 border-t border-amber-200/70 flex flex-wrap items-center justify-between gap-2 text-[11px] shrink-0">
+              <span class="font-bold text-slate-700 flex items-center gap-1.5">
                 <i data-lucide="check-square" class="w-3.5 h-3.5 text-amber-600"></i> Checklist do Educador para a Semana:
               </span>
-              <div class="flex flex-wrap items-center gap-2 text-slate-600 font-medium text-[10px]">
-                <span class="px-2 py-0.5 bg-white border border-amber-200 rounded-md font-semibold text-slate-700">[ ] Enviar desafio aos pais</span>
-                <span class="px-2 py-0.5 bg-white border border-amber-200 rounded-md font-semibold text-slate-700">[ ] Orar pelos pedidos da turma</span>
-                <span class="px-2 py-0.5 bg-white border border-amber-200 rounded-md font-semibold text-slate-700">[ ] Preparar material da próxima aula</span>
+              <div class="flex flex-wrap items-center gap-2 text-slate-600 font-medium text-[11px]">
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white border border-amber-200 rounded-lg font-semibold text-slate-700 cursor-pointer hover:border-amber-400">
+                  <input type="checkbox" class="accent-amber-500 rounded"> Enviar desafio aos pais
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white border border-amber-200 rounded-lg font-semibold text-slate-700 cursor-pointer hover:border-amber-400">
+                  <input type="checkbox" class="accent-amber-500 rounded"> Orar pelos pedidos da turma
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white border border-amber-200 rounded-lg font-semibold text-slate-700 cursor-pointer hover:border-amber-400">
+                  <input type="checkbox" class="accent-amber-500 rounded"> Preparar material da próxima aula
+                </label>
               </div>
             </div>
 
           </div>
         </div>
-
       </section>
 
     </div>
-
-  </main>
+</main>
   </div>
 
   <!-- RODAPÉ -->
@@ -1007,6 +1081,7 @@
   </footer>
 
   <!-- SCRIPT ENGINE BIBLEKIDS RÁPIDO & SIMPLES -->
+  <script src="data/novas_historias.js"></script>
   <script>
     // --- ESTADO GLOBAL DA APLICAÇÃO ---
     let idiomaAtual = 'pt';
@@ -1211,7 +1286,17 @@
       { id: 'filhoprodigo', num: 9, titulo: 'O Filho Pródigo', ref: 'Lucas 15', tag: 'Perdão do Pai', busca: 'O Filho Pródigo - Lucas 15' },
       { id: 'moises', num: 10, titulo: 'Moisés e o Mar Vermelho', ref: 'Êxodo 14', tag: 'Livramento Divino', busca: 'Moisés e o Mar Vermelho - Êxodo 14' },
       { id: 'jonas', num: 11, titulo: 'Jonas e o Grande Peixe', ref: 'Jonas 1–2', tag: 'Segunda Chance', busca: 'Jonas e o Grande Peixe - Jonas 1' },
-      { id: 'ressurreicao', num: 12, titulo: 'A Ressurreição de Jesus', ref: 'Mateus 28', tag: 'Ele Vive!', busca: 'A Ressurreição de Jesus - Mateus 28' }
+      { id: 'ressurreicao', num: 12, titulo: 'A Ressurreição de Jesus', ref: 'Mateus 28', tag: 'Ele Vive!', busca: 'A Ressurreição de Jesus - Mateus 28' },
+      { id: 'nascimento', num: 13, titulo: 'O Nascimento de Jesus', ref: 'Lucas 2', tag: 'Amor e Humildade', busca: 'O Nascimento de Jesus - Lucas 2' },
+      { id: 'zaqueu', num: 14, titulo: 'Zaqueu na Árvore', ref: 'Lucas 19', tag: 'Transformação', busca: 'Zaqueu na Árvore - Lucas 19' },
+      { id: 'jose', num: 15, titulo: 'José do Egito e o Perdão', ref: 'Gênesis 37–45', tag: 'Perdão e Sabedoria', busca: 'José do Egito - Gênesis 37' },
+      { id: 'jerico', num: 16, titulo: 'Josué e as Muralhas de Jericó', ref: 'Josué 6', tag: 'Fé e Obediência', busca: 'Josué e Jericó - Josué 6' },
+      { id: 'ester', num: 17, titulo: 'A Coragem da Rainha Ester', ref: 'Ester 4–7', tag: 'Coragem e Oração', busca: 'Rainha Ester - Ester 4' },
+      { id: 'ovelhaperdida', num: 18, titulo: 'A Ovelha Perdida', ref: 'Lucas 15', tag: 'Cuidado de Jesus', busca: 'A Ovelha Perdida - Lucas 15' },
+      { id: 'pedroaguas', num: 19, titulo: 'Pedro Anda Sobre as Águas', ref: 'Mateus 14', tag: 'Foco em Jesus', busca: 'Pedro Sobre as Águas - Mateus 14' },
+      { id: 'dezleprosos', num: 20, titulo: 'Os Dez Leprosos e a Gratidão', ref: 'Lucas 17', tag: 'Coração Grato', busca: 'Os Dez Leprosos - Lucas 17' },
+      { id: 'eliascorvos', num: 21, titulo: 'Elias e os Corvos', ref: '1 Reis 17', tag: 'Provisão de Deus', busca: 'Elias e os Corvos - 1 Reis 17' },
+      { id: 'rute', num: 22, titulo: 'Rute e Noemi', ref: 'Rute 1–2', tag: 'Lealdade e Família', busca: 'Rute e Noemi - Rute 1' }
     ];
 
     let itemSidebarAtivo = 'davi';
@@ -1351,23 +1436,47 @@
       const mapaImagensLocais = {
         noe: { pixar: "assets/images/noe_arca_pixar.jpg", coloring: "assets/images/noe_arca_coloring_169.jpg", storyboard: "assets/images/storybird_noe_completo.jpg" },
         criacao: { pixar: "assets/images/creation_pixar.jpg", coloring: "assets/images/creation_coloring.jpg", storyboard: "assets/images/storybird_creation_completo.jpg" },
-        pastor: { pixar: "assets/images/shepherd_pixar_169.jpg", coloring: "assets/images/shepherd_coloring_169.jpg", storyboard: "assets/images/storybird_shepherd_completo.jpg" },
+        pastor: { pixar: "assets/images/shepherd_pixar_169.jpg", coloring: "assets/images/shepherd_coloring_169.jpg", storyboard: "assets/images/NOVAS IMAGENS/storyboard_shepherd_completo.jpg" },
         tempestade: { pixar: "assets/images/jesus_acalma_tempestade_pixar.jpg", coloring: "assets/images/jesus_acalma_tempestade_coloring.jpg", storyboard: "assets/images/storybird_tempestade_completo.jpg" },
-        paes: { pixar: "assets/images/multiplicacao_paes_pixar.jpg", coloring: "assets/images/multiplicacao_paes_coloring.jpg" },
+        paes: { pixar: "assets/images/multiplicacao_paes_pixar.jpg", coloring: "assets/images/multiplicacao_paes_coloring.jpg", storyboard: "assets/images/storybird_paes_completo.jpg" },
         jonas: { pixar: "assets/images/jonah_pixar_169.jpg", coloring: "assets/images/jonah_coloring_169.jpg", storyboard: "assets/images/storybird_jonas_completo.jpg" },
-        daniel: { pixar: "assets/images/daniel_pixar_169.jpg", coloring: "assets/images/daniel_coloring_169.jpg" },
-        samaritano: { pixar: "assets/images/samaritan_pixar_169.jpg", coloring: "assets/images/samaritan_coloring_169.jpg" },
-        moises: { pixar: "assets/images/moses_pixar_169.jpg", coloring: "assets/images/moses_coloring_169.jpg" },
-        ressurreicao: { pixar: "assets/images/tomb_pixar_169.jpg", coloring: "assets/images/tomb_coloring_169.jpg" },
+        daniel: { pixar: "assets/images/daniel_pixar_169.jpg", coloring: "assets/images/daniel_coloring_169.jpg", storyboard: "assets/images/NOVAS IMAGENS/storybird_daniel_completo.jpg" },
+        samaritano: { pixar: "assets/images/samaritan_pixar_169.jpg", coloring: "assets/images/samaritan_coloring_169.jpg", storyboard: "assets/images/storybird_samaritano_completo.jpg" },
+        moises: { pixar: "assets/images/moses_pixar_169.jpg", coloring: "assets/images/moses_coloring_169.jpg", storyboard: "assets/images/storybird_moses_completo.jpg" },
+        ressurreicao: { pixar: "assets/images/tomb_pixar_169.jpg", coloring: "assets/images/tomb_coloring_169.jpg", storyboard: "assets/images/storybird_ressurreição_completo.jpg" },
         filhoprodigo: { pixar: "assets/images/filhoprodigo_pixar.jpg", coloring: "assets/images/filhoprodigo_coloring.jpg", storyboard: "assets/images/storybird_filhoprodigo_completo.jpg" },
-        prodigo: { pixar: "assets/images/filhoprodigo_pixar.jpg", coloring: "assets/images/filhoprodigo_coloring.jpg", storyboard: "assets/images/storybird_filhoprodigo_completo.jpg" }
+        prodigo: { pixar: "assets/images/filhoprodigo_pixar.jpg", coloring: "assets/images/filhoprodigo_coloring.jpg", storyboard: "assets/images/storybird_filhoprodigo_completo.jpg" },
+        nascimento: { pixar: "assets/images/nascimento_jesus_pixar.jpg", coloring: "assets/images/nascimento_jesus_coloring.jpg", storyboard: "assets/images/storybird_nascimento_completo.jpg" },
+        zaqueu: { pixar: "assets/images/zaqueu_pixar.jpg", coloring: "assets/images/zaqueu_coloring.jpg", storyboard: "assets/images/storybird_zaqueu_completo.jpg" },
+        jose: { pixar: "assets/images/jose_egito_pixar.jpg", coloring: "assets/images/jose_egito_coloring.jpg", storyboard: "assets/images/storybird_jose_completo.jpg" },
+        jerico: { pixar: "assets/images/jerico_pixar.jpg", coloring: "assets/images/jerico_coloring.jpg", storyboard: "assets/images/storybird_jerico_completo.jpg" },
+        ester: { pixar: "assets/images/ester_pixar.jpg", coloring: "assets/images/ester_coloring.jpg", storyboard: "assets/images/storybird_ester_completo.jpg" },
+        ovelha: { pixar: "assets/images/ovelha_perdida_pixar.jpg", coloring: "assets/images/ovelha_perdida_coloring.jpg", storyboard: "assets/images/storybird_ovelha_completo.jpg" },
+        pedro: { pixar: "assets/images/pedro_aguas_pixar.jpg", coloring: "assets/images/pedro_aguas_coloring.jpg", storyboard: "assets/images/storybird_pedro_aguas_completo.jpg" },
+        leprosos: { pixar: "assets/images/dez_leprosos_pixar.jpg", coloring: "assets/images/dez_leprosos_coloring.jpg", storyboard: "assets/images/storybird_dez_leprosos_completo.jpg" },
+        elias: { pixar: "assets/images/elias_corvos_pixar.jpg", coloring: "assets/images/elias_corvos_coloring.jpg", storyboard: "assets/images/storybird_elias_completo.jpg" },
+        rute: { pixar: "assets/images/rute_noemi_pixar.jpg", coloring: "assets/images/rute_noemi_coloring.jpg", storyboard: "assets/images/storybird_rute_completo.jpg" }
       };
+
+      const termoSemAcentoGlobal = termoNorm.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      const extras = window.NOVAS_HISTORIAS_BIBLEKIDS || {};
+      const extraEncontrado = Object.values(extras).find(item =>
+        (item.keywords || []).some(kw => {
+          const kwNorm = kw.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+          return termoNorm.includes(kw.toLowerCase()) || termoSemAcentoGlobal.includes(kwNorm);
+        })
+      );
 
       // 1. Verifica se corresponde a um tema clássico pré-configurado
       if (termoNorm.includes("davi") || termoNorm.includes("david") || termoNorm.includes("golias") || termoNorm.includes("goliath")) {
         dadosAula = montarEstrutura(TEMAS_PADRAO.davi, estiloVisual, lang);
+        dadosAula.imagem_storyboard = "assets/images/storybird_davi_completo.jpg";
       } else if (termoNorm.includes("criacao") || termoNorm.includes("criação") || termoNorm.includes("creation") || termoNorm.includes("creacion")) {
         dadosAula = montarEstrutura(TEMAS_PADRAO.criacao, estiloVisual, lang);
+        dadosAula.imagem_storyboard = "assets/images/storybird_creation_completo.jpg";
+      } else if (extraEncontrado) {
+        dadosAula = montarEstrutura(extraEncontrado, estiloVisual, lang);
+        dadosAula.imagem_storyboard = extraEncontrado.imagem_storyboard;
       } else {
         // Busca na biblioteca de 100 histórias se carregada
         let achado = bibliotecaLocal.find(h => 
@@ -1379,14 +1488,20 @@
         if (achado) {
           dadosAula = converterBibliotecaParaAula(achado, estiloVisual, lang);
         } else {
-          dadosAula = gerarAulaDinamica(termoBusca, estiloVisual, lang);
+          // SEM geração de história: apenas catálogo curado. Se não achar, avisa e não renderiza.
+          const statusEl = document.getElementById('status-aula');
+          if (statusEl) statusEl.innerText = `Não encontramos "${termoBusca}" no catálogo. Escolha uma das histórias disponíveis (100+).`;
+          return;
         }
 
         // Aplica imagem local se disponível para o tema
         const termoSemAcento = termoNorm.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
         for (const [chave, imgs] of Object.entries(mapaImagensLocais)) {
           const chaveNorm = chave.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-          if (termoNorm.includes(chave) || termoSemAcento.includes(chaveNorm)) {
+          // casa palavra inteira; evita que "noe" case dentro de "noemi" (Noemi/Rute)
+          const casa = (termoNorm.includes(chave) || termoSemAcento.includes(chaveNorm));
+          const ehNoemi = /\bnoemi\b/.test(termoSemAcento) || /\bnoemi\b/.test(termoNorm);
+          if (casa && !(chaveNorm === 'noe' && ehNoemi)) {
             dadosAula.imagem_pixar = imgs.pixar;
             dadosAula.imagem_coloring = imgs.coloring;
             if (imgs.storyboard) dadosAula.imagem_storyboard = imgs.storyboard;
@@ -1394,11 +1509,26 @@
             break;
           }
         }
+
       }
 
       aulaAtual = dadosAula;
       renderizarAulaNaTela(dadosAula);
       atualizarSelecaoSidebar(termoBusca);
+    }
+
+    // Construtor estruturado
+    // Atividades próprias da história -> {tit,desc} (não fabrica; sem Davi se houver própria). Fallback: TEMAS_PADRAO.davi.
+    function atividadesDaHistoria(h) {
+      const ap = h.atividades_pedagogicas || {}; const out = [];
+      const pickAge = (o) => o ? (o['6-8'] || o['3-5'] || o['9-12'] || {}) : {};
+      const cp = pickAge(ap.complete_palavra);
+      if (cp && (cp.instrucao || cp.texto_lacuna)) out.push({ tit: 'Complete a palavra', desc: [cp.instrucao, cp.texto_lacuna].filter(Boolean).join(' ') });
+      const dp = pickAge(ap.desembaralhe_palavras);
+      if (dp && (dp.enunciado || dp.dica)) out.push({ tit: 'Desembaralhe', desc: [dp.enunciado, dp.dica].filter(Boolean).join(' ') });
+      if (ap.caca_palavras && ap.caca_palavras.length) out.push({ tit: 'Caça-palavras', desc: ap.caca_palavras.join(', ') });
+      if (ap.desafio_semanal) out.push({ tit: 'Desafio da semana', desc: ap.desafio_semanal });
+      return out.length ? out : null;
     }
 
     // Construtor estruturado
@@ -1418,7 +1548,7 @@
         aplicacao: base.aplicacao[lang] || base.aplicacao.pt,
         palavras_caca: base.palavras_caca[lang] || base.palavras_caca.pt,
         quiz: base.quiz[lang] || base.quiz.pt,
-        atividades: base.atividades[lang] || base.atividades.pt,
+        atividades: (typeof atividadesDaHistoria==='function' ? atividadesDaHistoria(base) : null) || base.atividades[lang] || base.atividades.pt,
         desafio: base.desafio[lang] || base.desafio.pt
       };
     }
@@ -1433,6 +1563,15 @@
       setTimeout(() => {
         todasFolhas.forEach(p => p.classList.remove('no-print-temp'));
       }, 1000);
+    }
+
+
+    function imprimirGrupo(ids) {
+      const todasFolhas = document.querySelectorAll('.print-page');
+      todasFolhas.forEach(p => p.classList.add('no-print-temp'));
+      ids.forEach(id => { const el = document.getElementById(id); if (el) el.classList.remove('no-print-temp'); });
+      window.print();
+      setTimeout(() => todasFolhas.forEach(p => p.classList.remove('no-print-temp')), 1000);
     }
 
     function imprimirTodasFolhas() {
@@ -1478,6 +1617,9 @@
     }
 
     // Conversor da biblioteca de 100 histórias
+    // Fallback de imagem: arquivo local embarcado (NUNCA geração por IA / Pollinations / rede externa).
+    const DEFAULT_STORY_IMAGE = "assets/images/creation_pixar.jpg";
+
     function converterBibliotecaParaAula(h, estilo, lang) {
       const palavras = (h.atividades_pedagogicas && h.atividades_pedagogicas.caca_palavras) ? h.atividades_pedagogicas.caca_palavras : ["DEUS", "AMOR", "FE", "PAZ", "VIDA"];
       const quizItens = (h.quiz && h.quiz.length >= 3) ? h.quiz.slice(0, 3).map(q => ({
@@ -1488,61 +1630,291 @@
       })) : TEMAS_PADRAO.davi.quiz.pt;
 
       const narrativa = (h.narrativa_por_idade && h.narrativa_por_idade["6-8"]) ? h.narrativa_por_idade["6-8"] : h.mensagem_central;
-      const vers = h.versiculo ? h.versiculo.texto : "O Senhor é bom em todo o tempo.";
-      const vref = h.versiculo ? h.versiculo.ref : h.referencia;
+      // Correção bíblica: NÃO inventar versículo. Sem texto, usar referência; sem ref, usar referência da história.
+      const vers = (h.versiculo && h.versiculo.texto) ? h.versiculo.texto : "";
+      const vref = (h.versiculo && h.versiculo.ref) ? h.versiculo.ref : h.referencia;
 
-      // Imagem AI caso não tenha local
-      const promptAI = encodeURIComponent(`cute bible story for kids, ${h.titulo}, ${estilo === 'pixar' ? '3d pixar animation style, colorful bright lighting' : '2d flat cute cartoon storybook illustration'}`);
-      const imgUrl = `https://image.pollinations.ai/prompt/${promptAI}?width=800&height=600&nologo=true`;
+      // Imagem PRÉ-GERADA e embarcada (sem geração de imagem por IA / sem rede externa).
+      // Usa a própria imagem da história (recursos_visuais) com fallback shipped local.
+      const rv = h.recursos_visuais || {};
+      const imgPixar = rv.caminho_imagem_colorida || h.imagem_pixar || h.imagem || DEFAULT_STORY_IMAGE;
+      const imgColoring = rv.caminho_imagem_lineart || h.imagem_coloring || h.imagem_2d || imgPixar;
+      const imgStoryboard = rv.caminho_imagem_storyboard || h.imagem_storyboard || "";
+      const img = (estilo === 'coloring') ? (imgColoring || imgPixar) : (imgPixar || imgColoring);
+
+      // Aplicação prática: objeto {coracao,casa,escola} -> texto (evita "[object Object]").
+      const ap = h.aplicacao_pratica;
+      const aplicacaoStr = (ap && typeof ap === 'object')
+        ? [['Coração', ap.coracao], ['Casa', ap.casa], ['Escola', ap.escola]]
+            .filter(x => x[1]).map(x => `${x[0]}: ${x[1]}`).join('\n')
+        : (ap || "Devemos sempre confiar em Deus e amar os nossos amigos!");
 
       return {
         titulo: h.titulo,
         referencia: h.referencia,
         versiculo: vers,
         versiculo_ref: vref,
-        imagem: imgUrl,
+        imagem: img,
+        imagem_pixar: imgPixar,
+        imagem_coloring: imgColoring,
+        imagem_storyboard: imgStoryboard,
         historia: narrativa,
-        aplicacao: h.aplicacao_pratica || "Devemos sempre confiar em Deus e amar os nossos amigos!",
+        aplicacao: aplicacaoStr,
         palavras_caca: palavras.slice(0, 5),
         quiz: quizItens,
-        atividades: TEMAS_PADRAO.davi.atividades[lang] || TEMAS_PADRAO.davi.atividades.pt,
+        atividades: atividadesDaHistoria(h) || TEMAS_PADRAO.davi.atividades[lang] || TEMAS_PADRAO.davi.atividades.pt,
         desafio: (h.atividades_pedagogicas && h.atividades_pedagogicas.desafio_semanal) ? h.atividades_pedagogicas.desafio_semanal : "Praticar o amor e a oração com a família durante a semana!"
       };
     }
 
-    // Gerador dinâmico para qualquer versículo novo
-    function gerarAulaDinamica(termo, estilo, lang) {
-      const titulos = {
-        pt: `Lição Bíblica: ${termo}`,
-        en: `Bible Lesson: ${termo}`,
-        es: `Lección Bíblica: ${termo}`,
-        fr: `Leçon Biblique : ${termo}`
-      };
+    // --- TROCA DE VERSÃO BÍBLICA (domínio público; infra, dados a adicionar) ---
+    let currentTranslation = (function(){ try { const s=localStorage.getItem('biblekids_translation'); return s==='almeida1911' ? s : 'almeida1911'; } catch(e){ return 'almeida1911'; } })(); // só Almeida 1911 (domínio público); ignora valores antigos
+    const bibleCache = {};
+    const BIBLE_PUBLIC_DOMAIN = { almeida1911: 'João Ferreira de Almeida 1911' }; // só a 1911
 
-      const promptAI = encodeURIComponent(`cute bible story illustration for children, theme: ${termo}, ${estilo === 'pixar' ? '3d pixar disney style, vibrant colors' : '2d flat coloring storybook illustration'}`);
-      const imgUrl = `https://image.pollinations.ai/prompt/${promptAI}?width=800&height=600&nologo=true`;
+    async function loadBibleTranslation(id) {
+      if (bibleCache[id]) return bibleCache[id];
+      try {
+        const resp = await fetch('data/bible/' + id + '.json');
+        if (resp.ok) { bibleCache[id] = await resp.json(); }
+      } catch (e) { /* sem dados ainda; fallback */ }
+      return bibleCache[id] || null;
+    }
 
-      const palavrasPorLang = {
-        pt: ["DEUS", "AMOR", "FE", "GRATIDAO", "ORACAO"],
-        en: ["GOD", "LOVE", "FAITH", "PEACE", "PRAYER"],
-        es: ["DIOS", "AMOR", "FE", "GRATITUD", "ORACION"],
-        fr: ["DIEU", "AMOUR", "FOI", "PAIX", "PRIERE"]
-      };
+    // pré-carrega a versão atual + aplica
+    window.addEventListener('load', function(){ loadBibleTranslation(currentTranslation).then(applyTranslation); });
 
-      return {
-        titulo: titulos[lang] || titulos.pt,
-        referencia: termo,
-        versiculo: "Tudo posso naquele que me fortalece.",
-        versiculo_ref: "Filipenses 4:13",
-        imagem: imgUrl,
-        historia: `A Bíblia nos ensina que quando nos aproximamos de Deus com coração sincero em relação a ${termo}, Ele ouve as nossas orações e nos enche de paz. Assim como os heróis da fé confiaram no Senhor, nós também podemos caminhar com alegria e segurança sabendo que nunca estamos sozinhos!`,
-        aplicacao: "Em qualquer momento do seu dia, lembre-se de que Deus cuida de você com amor infinito. Seja bondoso com todos!",
-        palavras_caca: palavrasPorLang[lang] || palavrasPorLang.pt,
-        quiz: TEMAS_PADRAO.davi.quiz[lang] || TEMAS_PADRAO.davi.quiz.pt,
-        atividades: TEMAS_PADRAO.davi.atividades[lang] || TEMAS_PADRAO.davi.atividades.pt,
-        desafio: "Praticar uma atitude de carinho e orar pela sua família esta semana!"
+    function setTranslation(id) {
+      if (!BIBLE_PUBLIC_DOMAIN[id]) return;
+      currentTranslation = id;
+      try { localStorage.setItem('biblekids_translation', id); } catch(e) {}
+      loadBibleTranslation(id).then(() => { applyTranslation(); _apply(); });
+      const st = document.getElementById('translation-status');
+      const _apply = () => { if (st) { const loaded = bibleCache[id] && bibleCache[id].books ? bibleCache[id].books.length : 0; st.innerText = 'Versão: ' + BIBLE_PUBLIC_DOMAIN[id] + (loaded ? ' — Bíblia inteira carregada (' + loaded + ' livros); verificado=false.' : ' — sem dados; fallback; applied=false.'); } };
+      _apply();
+      // após carregar, atualiza status
+      if (st) { /* _apply já chamado dentro de loadBibleTranslation().then */ }
+    }
+
+    function applyTranslation() {
+      if (aulaAtual) renderizarAulaNaTela(aulaAtual);
+    }
+
+    // texto do versículo conforme versão; fallback p/ versículo da história (não fabrica)
+    function _norm(s){ return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim(); }
+    const PT_BOOK_ALIAS = { 'salmo':'salmos', 'salmos':'salmos', 'cantico':'cantares', 'cantico de salomao':'cantares', 'apocalipse':'apocalipse', 'joao':'joao', 'jo':'jo' };
+    function findBook(bible, name){
+      const n = _norm(name); if(!n || !bible || !bible.books) return null;
+      const alias = PT_BOOK_ALIAS[n];
+      return bible.books.find(b => _norm(b.name) === n || _norm(b.name) === n + 's' || _norm(b.name) === (alias||n) || _norm(b.name) === n.replace(/s$/,'')) || null;
+    }
+    function lookupVerse(bible, ref){
+      if(!bible || !ref) return null;
+      const m = (ref||'').trim().match(/^(.+?)\s+(\d+)(?::(\d+)(?:-(\d+))?)?/);
+      if(!m) return null;
+      const book = findBook(bible, m[1]); if(!book) return null;
+      const ch = (book.chapters||[]).find(c => String(c.chapter) === String(m[2])); if(!ch) return null;
+      if(!m[3]) return null; // sem nº de versículo -> fallback
+      const v1 = (ch.verses||[]).find(v => String(v.verse) === String(m[3]));
+      if(!v1) return null;
+      return v1.text || null; // (range: retorna o 1º versículo; não concatena tudo)
+    }
+    function getVerseText(aula) {
+      const base = aula.versiculo || '';
+      const bible = bibleCache[currentTranslation];
+      const ref = aula.versiculo_ref || aula.referencia || '';
+      const t = lookupVerse(bible, ref);
+      return t || base; // fallback p/ versículo da história; não fabrica
+    }
+
+    // Pares honestos derivados do quiz (não fabrica conteúdo novo).
+    function pairsFromQuiz(aula) {
+      const q = (aula && aula.quiz) ? aula.quiz : [];
+      return q.map((x, i) => ({ id: i + 1, q: (x.p || '').trim(), a: ((x.o && x.o[x.c] != null) ? String(x.o[x.c]) : '').trim(), j: (x.j || '').trim() })).filter(p => p.q && p.a);
+    }
+    function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+
+    function seededRng(str) {
+      let h = 2166136261 >>> 0;
+      for (let i = 0; i < str.length; i++) {
+        h ^= str.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return function () {
+        h += 0x6D2B79F5;
+        let t = Math.imul(h ^ (h >>> 15), 1 | h);
+        t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
       };
     }
+
+    function shortText(s, max) {
+      s = String(s || '').trim();
+      return s.length > max ? s.slice(0, max - 1).trim() + '…' : s;
+    }
+
+    function wrapLines(s, maxPerLine, maxLines) {
+      const words = String(s || '').trim().split(/\s+/).filter(Boolean);
+      const lines = [];
+      let cur = '';
+      for (const w of words) {
+        if (!cur) { cur = w; }
+        else if ((cur + ' ' + w).length <= maxPerLine) { cur += ' ' + w; }
+        else { lines.push(cur); cur = w; if (lines.length >= maxLines) break; }
+      }
+      if (cur && lines.length < maxLines) lines.push(cur);
+      if (lines.length === maxLines && words.join(' ').length > lines.join(' ').length) {
+        lines[maxLines - 1] = shortText(lines[maxLines - 1], maxPerLine);
+      }
+      return lines;
+    }
+
+    function svgTextLines(x, yStart, lineHeight, lines, fontSize, fontWeight, fill) {
+      return `<text x="${x}" y="${yStart}" text-anchor="middle" font-size="${fontSize}" font-weight="${fontWeight}" fill="${fill}">` +
+        lines.map((l, idx) => `<tspan x="${x}" dy="${idx === 0 ? 0 : lineHeight}">${esc(l)}</tspan>`).join('') +
+        `</text>`;
+    }
+
+    // 1. LABIRINTO BÍBLICO (SVG preto e branco para colorir/resolver)
+    function renderMaze(aula) {
+      const el = document.getElementById('maze-container');
+      if (!el) return;
+      const rand = seededRng((aula && (aula.id || aula.titulo)) || 'biblekids');
+      const cols = 10, rows = 5;
+      const grid = Array.from({ length: rows }, () => Array.from({ length: cols }, () => ({ v: false, n: true, s: true, e: true, w: true })));
+      const stack = [[0, 0]];
+      grid[0][0].v = true;
+      const dirs = [[-1, 0, 'n', 's'], [1, 0, 's', 'n'], [0, 1, 'e', 'w'], [0, -1, 'w', 'e']];
+      while (stack.length) {
+        const [r, c] = stack[stack.length - 1];
+        const neighbors = [];
+        for (const [dr, dc, w1, w2] of dirs) {
+          const nr = r + dr, nc = c + dc;
+          if (nr >= 0 && nr < rows && nc >= 0 && nc < cols && !grid[nr][nc].v) neighbors.push([nr, nc, w1, w2]);
+        }
+        if (!neighbors.length) { stack.pop(); continue; }
+        const [nr, nc, w1, w2] = neighbors[Math.floor(rand() * neighbors.length)];
+        grid[r][c][w1] = false;
+        grid[nr][nc][w2] = false;
+        grid[nr][nc].v = true;
+        stack.push([nr, nc]);
+      }
+      grid[0][0].w = false;
+      grid[rows - 1][cols - 1].e = false;
+
+      const cellW = 37, cellH = 34, ox = 115, oy = 24;
+      let walls = '';
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const x = ox + c * cellW, y = oy + r * cellH, cell = grid[r][c];
+          if (cell.n) walls += `<line x1="${x}" y1="${y}" x2="${x + cellW}" y2="${y}" />`;
+          if (cell.s) walls += `<line x1="${x}" y1="${y + cellH}" x2="${x + cellW}" y2="${y + cellH}" />`;
+          if (cell.w) walls += `<line x1="${x}" y1="${y}" x2="${x}" y2="${y + cellH}" />`;
+          if (cell.e) walls += `<line x1="${x + cellW}" y1="${y}" x2="${x + cellW}" y2="${y + cellH}" />`;
+        }
+      }
+
+      const startLines = wrapLines((aula && aula.titulo) ? aula.titulo.split(' ')[0] : 'Início', 11, 3);
+      const endLines = wrapLines((aula && aula.tema) ? aula.tema : ((aula && aula.versiculo) ? aula.versiculo : 'Vitória'), 11, 3);
+
+      el.innerHTML = `
+        <svg viewBox="0 0 600 220" class="w-full max-w-[580px] h-auto" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="592" height="212" rx="14" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/>
+          <!-- Decorações para colorir -->
+          <path d="M26 22 Q32 12 42 16 Q50 10 58 16 Q66 16 64 24 Z" fill="none" stroke="#64748b" stroke-width="1.5"/>
+          <polygon points="558,20 561,26 568,27 563,32 564,39 558,35 552,39 553,32 548,27 555,26" fill="none" stroke="#64748b" stroke-width="1.5"/>
+          <path d="M26 196 Q32 186 38 196 Q44 184 50 196 Q56 186 62 196 Z" fill="none" stroke="#64748b" stroke-width="1.5"/>
+          <!-- Início (esquerda) -->
+          <rect x="12" y="30" width="94" height="62" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+          <text x="59" y="45" text-anchor="middle" font-size="8" font-weight="800" fill="#475569">INÍCIO ▶</text>
+          ${svgTextLines(59, 58, 10.5, startLines, 8, 900, '#0f172a')}
+          <!-- Labirinto -->
+          <g stroke="#0f172a" stroke-width="2.6" stroke-linecap="round">${walls}</g>
+          <!-- Destino (direita) -->
+          <rect x="494" y="128" width="94" height="68" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+          <text x="541" y="143" text-anchor="middle" font-size="8" font-weight="800" fill="#475569">★ DESTINO</text>
+          ${svgTextLines(541, 156, 10.5, endLines, 8, 900, '#0f172a')}
+        </svg>`;
+    }
+
+    // 2. LIGUE OS CAMINHOS (4 ou 3 trilhas entrelaçadas em SVG)
+    function renderTangledPaths(aula) {
+      const el = document.getElementById('paths-container');
+      const key = document.getElementById('paths-key');
+      if (!el) return;
+      const pairs = pairsFromQuiz(aula).slice(0, 4);
+      if (!pairs.length) {
+        el.innerHTML = '<p class="text-xs text-slate-400">Sem pares para esta história.</p>';
+        if (key) key.innerText = '';
+        return;
+      }
+      const n = pairs.length;
+      const rand = seededRng(((aula && (aula.id || aula.titulo)) || 'paths') + '-paths');
+      const order = pairs.map((_, i) => i);
+      for (let i = order.length - 1; i > 0; i--) {
+        const j = Math.floor(rand() * (i + 1));
+        [order[i], order[j]] = [order[j], order[i]];
+      }
+      if (n > 1 && order.every((v, i) => v === i)) {
+        [order[0], order[1]] = [order[1], order[0]];
+      }
+
+      const W = 600, H = 244;
+      const colW = W / n;
+      const topXs = pairs.map((_, i) => colW * i + colW / 2);
+      const botXs = order.map((_, i) => colW * i + colW / 2);
+
+      // Pontos de ligação (sem linhas prontas, para a criança traçar o caminho)
+      let dots = '';
+      for (let i = 0; i < n; i++) {
+        dots += `<circle cx="${topXs[i]}" cy="68" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>`;
+        dots += `<circle cx="${botXs[i]}" cy="174" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>`;
+      }
+
+      const boxW = Math.min(168, colW - 14);
+      const maxChars = Math.floor(boxW / 6.2);
+      let topBoxes = '', botBoxes = '';
+      for (let i = 0; i < n; i++) {
+        const x = topXs[i] - boxW / 2;
+        const lines = wrapLines(pairs[i].q, maxChars, 2);
+        topBoxes += `
+          <rect x="${x}" y="8" width="${boxW}" height="56" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+          <text x="${topXs[i]}" y="22" text-anchor="middle" font-size="8.5" font-weight="900" fill="#475569">${i + 1}.</text>
+          ${svgTextLines(topXs[i], 35, 11, lines, 8.5, 700, '#0f172a')}`;
+      }
+      for (let pos = 0; pos < n; pos++) {
+        const pairIdx = order[pos];
+        const x = botXs[pos] - boxW / 2;
+        const letter = String.fromCharCode(65 + pos);
+        const lines = wrapLines(pairs[pairIdx].a, maxChars, 2);
+        botBoxes += `
+          <rect x="${x}" y="178" width="${boxW}" height="56" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+          <text x="${botXs[pos]}" y="192" text-anchor="middle" font-size="8.5" font-weight="900" fill="#475569">${letter}.</text>
+          ${svgTextLines(botXs[pos], 205, 11, lines, 8.5, 700, '#0f172a')}`;
+      }
+
+      el.innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" class="w-full max-w-[580px] h-auto" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="${W - 8}" height="${H - 8}" rx="14" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+          ${topBoxes}
+          ${botBoxes}
+          ${dots}
+        </svg>`;
+
+      const gabExtra = document.getElementById('gabarito-extra');
+      if (gabExtra) {
+        const ligacoes = pairs.map((p, i) => {
+          const letter = String.fromCharCode(65 + order.indexOf(i));
+          return `<b>${i + 1} → ${letter}</b> (${esc(p.a)})`;
+        }).join(' &nbsp;•&nbsp; ');
+        gabExtra.innerHTML =
+          `<div><b>Labirinto Bíblico:</b> Caminho contínuo da entrada (<b>INÍCIO</b>, canto superior esquerdo) até a saída (<b>DESTINO</b>, canto inferior direito).</div>` +
+          `<div><b>Ligue os Caminhos:</b> ${ligacoes}</div>`;
+      }
+    }
+
+    function renderMatching(aula) { renderMaze(aula); }
+    function renderMemory(aula) { renderTangledPaths(aula); }
 
     // --- RENDERIZAÇÃO DOS COMPONENTES VISUAIS ---
     let modoStoryboard = 'poster'; // 'poster' (cartaz StoryBird completo) ou 'quadros' (5 tirinhas com falas)
@@ -1567,7 +1939,7 @@
       const temaNorm = ((aula.titulo || '') + " " + (aula.referencia || '')).toLowerCase();
       const isDavi = temaNorm.includes("davi") || temaNorm.includes("golias");
       const isProdigo = temaNorm.includes("prodigo") || temaNorm.includes("pródigo");
-      const isNoe = temaNorm.includes("noe") || temaNorm.includes("noé") || temaNorm.includes("arca");
+      const isNoe = (/\bnoe\b|\bnoé\b/.test(temaNorm) || temaNorm.includes("arca")) && !/\bnoemi\b/.test(temaNorm);
       const isJonas = temaNorm.includes("jonas") || temaNorm.includes("peixe");
 
       let posterSrc = aula.imagem_storyboard;
@@ -1775,7 +2147,17 @@
     function renderizarAulaNaTela(aula) {
       document.getElementById('story-title').innerText = aula.titulo;
       document.getElementById('badge-referencia').innerText = aula.referencia;
-      document.getElementById('story-verse').innerText = `"${aula.versiculo}"`;
+      // Quadro do topo: nome da mensagem + referência
+      const _atualTitulo = document.getElementById('atual-titulo');
+      if (_atualTitulo) _atualTitulo.innerText = aula.titulo;
+      const _atualRef = document.getElementById('atual-referencia');
+      if (_atualRef) _atualRef.innerText = aula.referencia;
+      // Versículo inteiro + referência do versículo (texto já disponível no app; verificar tradução/completude; versão domínio público não aplicada)
+      const _atualVers = document.getElementById('atual-versiculo');
+      if (_atualVers) { const _vt = getVerseText(aula); _atualVers.innerText = _vt ? `“${_vt}”` : ''; }
+      const _atualVersRef = document.getElementById('atual-versiculo-ref');
+      if (_atualVersRef) _atualVersRef.innerText = aula.versiculo_ref || aula.referencia || '';
+      document.getElementById('story-verse').innerText = `"${getVerseText(aula)}"`;
       document.getElementById('story-verse-ref').innerText = aula.versiculo_ref;
       
       const imgEl = document.getElementById('story-image');
@@ -1806,6 +2188,8 @@
 
       // Atividades
       renderizarAtividades(aula.atividades);
+      renderMatching(aula);
+      renderMemory(aula);
 
       // Desafio
       document.getElementById('weekly-challenge').innerText = aula.desafio;
@@ -2020,5 +2404,15 @@ ${aulaAtual.desafio}`;
     }
   </script>
 
+  <!-- PWA: registrar service worker (requer HTTPS ou localhost; não funciona em file://) -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
 </body>
 </html>
+
+

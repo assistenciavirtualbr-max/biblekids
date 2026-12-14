@@ -1,0 +1,96 @@
+﻿assets\images\1_Ilustrao_central_coloridaA_cute_3D_DisneyPixarstyle_illust.jpg
+assets\images\A_169_widescreen_storyboard_poster_on_an_antique_parchment_b.jpg
+assets\images\A_cute_3D_DisneyPixarstyle_illustration_of_a_young_boy_from.jpg
+assets\images\A_cute_3D_DisneyPixarstyle_illustration_of_the_moment_of_Cre.jpg
+assets\images\bethesda_coloring.jpg
+assets\images\bethesda_pixar.jpg
+assets\images\biblekids_logo.png
+assets\images\carl_bloch_bethesda.jpg
+assets\images\children_coloring.jpg
+assets\images\children_pixar.jpg
+assets\images\Coloring_book_page_for_children_pure_blackandwhite_line_art.jpg
+assets\images\creation_coloring_horizontal.jpg
+assets\images\criacao_hq_cena1.jpg
+assets\images\criacao_hq_cena2.jpg
+assets\images\criacao_hq_cena3.jpg
+assets\images\criacao_hq_cena4.jpg
+assets\images\criacao_mundo_coloring_widescreen.jpg
+assets\images\cross_coloring.jpg
+assets\images\cross_pixar.jpg
+assets\images\daniel na cova dos leoes.jpg
+assets\images\daniel_hq_cena1.jpg
+assets\images\daniel_hq_cena2.jpg
+assets\images\daniel_hq_cena3.jpg
+assets\images\daniel_hq_cena4.jpg
+assets\images\davi_hq_cena1.jpg
+assets\images\davi_hq_cena2.jpg
+assets\images\davi_hq_cena3.jpg
+assets\images\davi_hq_cena4.jpg
+assets\images\david_coloring.jpg
+assets\images\david_coloring_gold.jpg
+assets\images\david_pixar_gold.jpg
+assets\images\filipenses_coloring.jpg
+assets\images\filipenses_pixar.jpg
+assets\images\Imagem_para_colorir_lineartColoring_book_page_for_children_p.jpg
+assets\images\jesus_teacher.png
+assets\images\joao316_coloring.jpg
+assets\images\joao316_pixar.jpg
+assets\images\lampada_coloring.jpg
+assets\images\lampada_pixar.jpg
+assets\images\loaves_application.jpg
+assets\images\loaves_coloring.jpg
+assets\images\loaves_coloring.svg
+assets\images\loaves_coloring_clean.jpg
+assets\images\loaves_everyday.jpg
+assets\images\loaves_everyday.svg
+assets\images\loaves_master_sheet.jpg
+assets\images\loaves_pixar.jpg
+assets\images\loaves_pixar.svg
+assets\images\moses_coloring.jpg
+assets\images\moses_pixar.jpg
+assets\images\noah_coloring.jpg
+assets\images\noah_pixar.jpg
+assets\images\noe_hq_cena1.jpg
+assets\images\noe_hq_cena2.jpg
+assets\images\noe_hq_cena3.jpg
+assets\images\noe_hq_cena4.jpg
+assets\images\NOVAS IMAGENS\bom_pastor_storybord.jpg
+assets\images\NOVAS IMAGENS\criacao_mundo_storybird.jpg
+assets\images\NOVAS IMAGENS\moises_mar_vermelho_storybord.jpg
+assets\images\NOVAS IMAGENS\multiplica#U00e7#U00e3o_storybord.jpg
+assets\images\NOVAS IMAGENS\multiplicação_storybord.jpg
+assets\images\NOVAS IMAGENS\ressurrei#U00e7#U00e3o_storybord.jpg
+assets\images\NOVAS IMAGENS\ressurreição_storybord.jpg
+assets\images\NOVAS IMAGENS\storybird_shepherd_completo.jpg
+assets\images\NOVAS IMAGENS\tempestada_ storubord.jpg
+assets\images\padrao_ouro_davi.jpg
+assets\images\pastor_hq_cena1.jpg
+assets\images\pastor_hq_cena2.jpg
+assets\images\pastor_hq_cena3.jpg
+assets\images\pastor_hq_cena4.jpg
+assets\images\pesca_coloring.jpg
+assets\images\pesca_pixar.jpg
+assets\images\salmo91_coloring.jpg
+assets\images\salmo91_pixar.jpg
+assets\images\samaritan_coloring.jpg
+assets\images\samaritan_pixar.jpg
+assets\images\storybird_davi_cena1_coloring.jpg
+assets\images\storybird_davi_cena2_coloring.jpg
+assets\images\storybird_davi_cena3_coloring.jpg
+assets\images\storybird_davi_cena4_coloring.jpg
+assets\images\storybird_davi_cena5_coloring.jpg
+assets\images\storybird_ressurrei#U00e7#U00e3o_completo.jpg
+assets\images\storybird_shepherd_completo.jpg
+assets\images\Storyboard_5_painis_ttuloA_169_widescreen_storyboard_poster.jpg
+assets\images\tempestade_hq_cena1.jpg
+assets\images\tempestade_hq_cena2.jpg
+assets\images\tempestade_hq_cena3.jpg
+assets\images\tempestade_hq_cena4.jpg
+assets\images\test_bowyer.jpg
+assets\images\test_creation_flux_169.jpg
+assets\images\test_derived_coloring.jpg
+assets\images\test_loaves_pixar.jpg
+assets\images\test_murillo_full.jpg
+assets\images\test_pollinations_cross.jpg
+assets\images\tomb_coloring.jpg
+assets\images\tomb_pixar.jpg

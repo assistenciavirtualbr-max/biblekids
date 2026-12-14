@@ -69,6 +69,16 @@ nem aviso de licença da tradução usada. Os versículos em português **parece
 a *Almeida* clássica, mas isso **não foi confirmado**; o app não declara as
 versões usadas em inglês, espanhol e francês.
 
+**NVI:** `webfetch` confirmou que **NVI** existe (**NVI-PT** Português, **NVI-ES** Espanhol, **NIV** English; **não há NVI-FR**; Francês→BDS/LSG/NEG1979/SG21), mas é **protegida** (*"NVI® © 1999, 2015, 2022 por **Biblica, Inc.**… Usado con permiso… **All rights reserved worldwide**"* + **Editora Vida**). **Venda comercial exige licença** da editora + atribuição; **não** raspar BibleGateway; **não** há dados NVI no app. O app **não usa NVI** + tradução **não identificada** + versículos **truncados**. 
+
+**Correções seguras aplicadas:** removido fallback inventado `versiculo`="O Senhor é bom em todo o tempo."; `gerarAulaDinamica`/Pollinations removidos; `Filipenses 4:13` hardcoded removido; `aplicacao_pratica`→texto. **Não** fabricamos NVI. 
+
+**Auditoria automática:** `REVISAO_BIBLICA.md` — **6 truncados** + **13** livro-diferente (revisar; muitos temáticos OK) + `atividades`=`TEMAS_PADRAO.davi` em toda história. **Revisão teológica** + licença ainda necessárias. 
+
+**Domínio público (escolha implementada como metadado/pipeline, NÃO aplicado ao texto):** `data/version.json.translation` (`current:unknown`, `target:public-domain`, `applied:false`, por idioma: PT só Almeida 1911, EN KJV✅/WEB, ES RV1909, FR Segond1910, `attribution_required`, `needs_review`, `verified_against_source:false`). `TRANSLATIONS.md`. Pipeline `scripts/remap_verses_kjv.js` (KJV Public Domain via bible-api; grava **draft** + relatório `verified:false`, **não** sobrescreve; **não executado**; mapa PT→EN incompleto; revisão teológica obrigatória). **Não afirma que 110 já são domínio público.** 
+
+**Bíblia inteira agora (PD):** `data/bible/almeida1911.json` — **66 livros + 31.102 versículos** de **João Ferreira de Almeida 1911**, convertido de **`original/1911-JFAAtualizada.json`** do repo **`BibliaJFAAL/JFAAL`** (`https://github.com/BibliaJFAAL/JFAAL`, domínio público base-1911; `translation` interna **"Almeida Atualizada"**; `abbreviation almeida`; typo "Ferreeira"). **Projeto repo: MIT** + **texto JFAAL atualizado: CC-BY-3.0-BR © Marcos Cristiano Alves Ferreira + atribuição** — **mas usamos `original/` (1911 PD), NÃO `atualizada/JFAAL`**. `applied` (Bíblia inteira + versículo)=true; `verified_against_source=false`; `needs_review=true`; **110 histórias não remapeadas**; **não verificado canonicidade**; **não revisão teológica**. **Somente `almeida1911`; Bíblia Livre removida; **NÃO é CC0** — **CC-BY-3.0-BR** (`blivre/BibliaLivre` `LICENCA.md`); não usada.** **Padrão `almeida1911`.** **Atribuição conforme fonte.** 
+
 **Ação recomendada para uso comercial:** verifique a procedência e a licença de
 **cada** tradução usada. Se precisar de base livre, prefira traduções de
 domínio público, por exemplo:
@@ -84,14 +94,28 @@ projeto; o **texto literal dos versículos** segue a licença da tradução.
 
 ## 4. Imagens e arte — VERIFICAR PROCEDÊNCIA ANTES DE USO COMERCIAL
 
+### Geração desativada
+A aplicação **não gera histórias** nem **gera imagens**. `gerarAulaDinamica` e o
+serviço externo **Pollinations.AI** (`image.pollinations.ai`) foram **removidos**;
+**não há chamadas de API de imagem** nem chave. Sem correspondência no catálogo
+curado, o app **avisa** em vez de inventar. As histórias vêm de catálogo fixo
+(`data/`, 100 + 10 = 110; `data/version.json` p/ atualização). 
+**182 imagens referenciadas estão ausentes** (`MISSING_IMAGES.md`); usa **fallback
+local** `assets/images/creation_pixar.jpg` até você adicionar as imagens pré-geradas.
+(App é **PWA**: `manifest.webmanifest` + `sw.js`; cacheia app+conteúdo; **CDN**
+externo só se online — self-hospedar p/ offline total.)
+
 A licença comercial deste projeto **não** recobre automaticamente `assets/images/`,
 `assets/images_nao_usadas/`, `assets/images.zip`, `assets/images/NOVAS IMAGENS/`
 nem `assets/biblekids_logo.ico`. Procedência encontrada:
 
 - `PROMPTS_BING_10_HISTORIAS.md` indica que imagens foram geradas com
-  **Bing Image Creator** (Microsoft) a partir de prompts incluídos no repo.
-  Direitos sobre imagens geradas por IA dependem dos **termos do serviço** de
-  geração vigentes na data de criação; confirme se concedem uso comercial.
+  **Bing Image Creator** (Microsoft) a partir de prompts incluídos no repo, e o
+  autor confirma que **as imagens foram criadas no Bing**.
+  Direitos sobre imagens geradas por IA dependem dos **termos atuais do
+  Bing Image Creator/Microsoft** para **uso comercial** e redistribuição na
+  data de criação; confirme que concedem **uso comercial** e que não há
+  conteúdo protegido (personagens/marcas/texto) embutido.
 - Várias imagens geradas com estilo **"Disney Pixar-style" / "Pixar"** e nomes
   `storybird_*`. **Marcas:** citar "Disney/Pixar/Storybird" como estilo não é
   endosso; para uso comercial, considere renomear o estilo (ex.: "3D infantil

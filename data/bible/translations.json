@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "note": "Somente João Ferreira de Almeida 1911 (domínio público). Bíblia Livre removida p/ não confundir. (Bíblia Livre=CC-BY-3.0-BR, NÃO CC0.) applied=true (Bíblia+versículo); verified=false; needs_review. Não parecer jurídico.",
+  "default_translation": "almeida1911",
+  "single_choice": "almeida1911",
+  "translations": [
+    {
+      "id": "almeida1911",
+      "name": "João Ferreira de Almeida 1911",
+      "language": "pt",
+      "license": "public-domain",
+      "license_note": "Domínio público (não ARC2009/NVI-PT). Verificar fonte exata + edição 1911.",
+      "source": "A obter/verificar (corpus completo; NÃO incluído).",
+      "file": "data/bible/almeida1911.json",
+      "applied": true,
+      "verified_against_source": false,
+      "attribution_required": false,
+      "needs_review": true,
+      "books_expected": 66,
+      "format": "{ schema_version, translation, books: [ { id, name, chapters: [ { chapter, verses: [ { verse, text } ] } ] } ] }"
+    }
+  ]
+}

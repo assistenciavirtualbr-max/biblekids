@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "content_version": 4,
+  "updated_at": "2026-11-29",
+  "min_app_version": "1.0.0",
+  "stories_total_min": 100,
+  "stories_curated": 110,
+  "stories_file": "data/biblioteca_biblica.json",
+  "translation": {
+    "current": "almeida1911",
+    "current_status": "João Ferreira de Almeida 1911 (domínio público base; fonte JFAAL original/; translation interna 'Almeida Atualizada'; NÃO verificado canonicidade; narrativas das 110 não remapeadas)",
+    "not_nvi": true,
+    "target": "public-domain",
+    "applied": true,
+    "applied_scope": "Bíblia inteira (66 livros/31.102) + versículo renderizado; translation.applied (110) = false; verified_against_source=false; needs_review=true",
+    "chosen": [
+      {
+        "id": "almeida1911",
+        "name": "João Ferreira de Almeida 1911",
+        "license": "public-domain",
+        "file": "data/bible/almeida1911.json",
+        "applied": true,
+        "verified_against_source": false,
+        "needs_review": true
+      }
+    ],
+    "single_choice": "almeida1911",
+    "bible_livre_note": "Bíblia Livre (BLIVRE) REMOVIDA p/ não confundir; NÃO é CC0 — é CC-BY-3.0-BR (comercial c/ atribuição); `blivre/BibliaLivre` LICENCA.md; NÃO usada.",
+    "attribution_required": true,
+    "needs_review": true,
+    "license_note": "Domínio público (Almeida 1911) remove custo de licença; verificar fonte + atribuição + revisão teológica + completude; JFAAL MIT+CC-BY p/ versão atualizada (não usada); NÃO parecer jurídico."
+  },
+  "verified_against_source": false,
+  "notes": "Catalogo curado. Sem geracao de historia/imagem. Adicionar nova historia = novo JSON + imagens pre-geradas + bump content_version + republicar. Ver MISSING_IMAGES.md, REVISAO_BIBLICA.md, TRANSLATIONS.md, data/bible/."
+}

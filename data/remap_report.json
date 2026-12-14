@@ -1,0 +1,625 @@
+{
+  "generated": "2026-11-29T18:06:20.133Z",
+  "note": "KJV Public Domain; verified:false; NEEDS TEOLOGICAL REVIEW; NOT applied to source",
+  "counts": {
+    "fetched_unverified": 15,
+    "error": 85
+  },
+  "items": [
+    {
+      "id": "msg_001_criacao_mundo",
+      "ref": "Gênesis 1:1",
+      "passage_en": "Genesis+1:1",
+      "kjv_len": 54,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_002_adao_eva_eden",
+      "ref": "Gênesis 2:15",
+      "passage_en": "Genesis+2:15",
+      "kjv_len": 94,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_003_noe_arca",
+      "ref": "Gênesis 6:9",
+      "passage_en": "Genesis+6:9",
+      "kjv_len": 112,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_004_torre_babel",
+      "ref": "Provérbios 16:18",
+      "passage_en": "Proverbs+16:18",
+      "kjv_len": 68,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_005_chamado_abraao",
+      "ref": "Gênesis 12:2",
+      "passage_en": "Genesis+12:2",
+      "kjv_len": 117,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_006_promessa_abraao",
+      "ref": "Gênesis 15:6",
+      "passage_en": "Genesis+15:6",
+      "kjv_len": 72,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_007_abraao_isaque",
+      "ref": "Gênesis 22:14",
+      "passage_en": "Genesis+22:14",
+      "kjv_len": 126,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_008_jaco_escada",
+      "ref": "Gênesis 28:15",
+      "passage_en": "Genesis+28:15",
+      "kjv_len": 205,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_009_jose_tunica",
+      "ref": "Jeremias 29:11",
+      "passage_en": "Jeremiah+29:11",
+      "kjv_len": 129,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_010_jose_perdao",
+      "ref": "Gênesis 50:20",
+      "passage_en": "Genesis+50:20",
+      "kjv_len": 135,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_011_nascimento_moises",
+      "ref": "Salmos 121:7",
+      "passage_en": "Psalms+121:7",
+      "kjv_len": 71,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_012_sarca_ardente",
+      "ref": "Êxodo 3:5",
+      "passage_en": "Exodus+3:5",
+      "kjv_len": 123,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_013_libertacao_egito",
+      "ref": "Êxodo 6:6",
+      "passage_en": "Exodus+6:6",
+      "kjv_len": 238,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_014_mar_vermelho",
+      "ref": "Êxodo 14:14",
+      "passage_en": "Exodus+14:14",
+      "kjv_len": 59,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_015_deus_envia_mana",
+      "ref": "Mateus 6:11",
+      "passage_en": "Matthew+6:11",
+      "kjv_len": 33,
+      "status": "fetched_unverified"
+    },
+    {
+      "id": "msg_016_dez_mandamentos",
+      "ref": "Salmos 119:105",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_017_queda_jerico",
+      "ref": "Hebreus 11:30",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_018_gideao_300",
+      "ref": "Zacarias 4:6",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_019_sansao_forca",
+      "ref": "Filipenses 4:13",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_020_rute_noemi",
+      "ref": "Rute 1:16",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_021_samuel_voz_deus",
+      "ref": "1 Samuel 3:10",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_022_davi_golias",
+      "ref": "1 Samuel 17:45",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_023_davi_jonatas",
+      "ref": "Provérbios 17:17",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_024_davi_escolhido",
+      "ref": "1 Samuel 16:7",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_025_salomao_sabedoria",
+      "ref": "Tiago 1:5",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_026_elias_profetas_baal",
+      "ref": "1 Reis 18:39",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_027_elias_viuva_sarepta",
+      "ref": "1 Reis 17:14",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_028_daniel_cova_leoes",
+      "ref": "Daniel 6:22",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_029_fornalha_ardente",
+      "ref": "Isaías 43:2",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_030_ester_salva_povo",
+      "ref": "Ester 4:14",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_031_anuncio_jesus",
+      "ref": "Lucas 1:37",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_032_nascimento_jesus",
+      "ref": "Lucas 2:11",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_033_magos_visitam_jesus",
+      "ref": "Mateus 2:11",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_034_jesus_templo_12anos",
+      "ref": "Lucas 2:52",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_035_batismo_jesus",
+      "ref": "Mateus 3:17",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_036_jesus_vence_tentacao",
+      "ref": "Mateus 4:4",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_037_chamado_discipulos",
+      "ref": "Mateus 4:19",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_038_bodas_cana",
+      "ref": "João 2:5",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_039_jesus_nicodemos",
+      "ref": "João 3:16",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_040_mulher_samaritana",
+      "ref": "João 4:14",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_041_pesca_maravilhosa",
+      "ref": "Lucas 5:5",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_042_cura_paralitico",
+      "ref": "Marcos 2:11",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_043_jesus_acalma_tempestade",
+      "ref": "Marcos 4:39",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_044_multiplicacao_paes",
+      "ref": "João 6:35",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_045_jesus_anda_aguas",
+      "ref": "Mateus 14:27",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_046_cura_bartimeu",
+      "ref": "Marcos 10:52",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_047_dez_leprosos",
+      "ref": "Lucas 17:17-18",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_048_ressurreicao_lazaro",
+      "ref": "João 11:25",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_049_zaqueu_encontra_jesus",
+      "ref": "Lucas 19:10",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_050_jesus_recebe_criancas",
+      "ref": "Marcos 10:14",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_051_entrada_triunfal",
+      "ref": "Mateus 21:9",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_052_ultima_ceia",
+      "ref": "Lucas 22:19",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_053_jesus_getsemani",
+      "ref": "Mateus 26:39",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_054_morte_cruz",
+      "ref": "Lucas 23:34",
+      "status": "error",
+      "reason": "HTTP 429"
+    },
+    {
+      "id": "msg_055_ressurreicao_jesus",
+      "ref": "Lucas 24:6",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_056_jesus_aparece_discipulos",
+      "ref": "João 20:29",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_057_grande_comissao",
+      "ref": "Mateus 28:19–20",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_058_ascensao_jesus",
+      "ref": "Atos 1:11",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_059_pentecostes_espirito_santo",
+      "ref": "Atos 2:4",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_060_paulo_silas_prisao",
+      "ref": "Atos 16:31",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_061_bom_samaritano",
+      "ref": "Lucas 10:27",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_062_ovelha_perdida",
+      "ref": "Lucas 15:7",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_063_moeda_perdida",
+      "ref": "Lucas 15:10",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_064_filho_prodigo",
+      "ref": "Lucas 15:24",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_065_o_semeador",
+      "ref": "Mateus 13:23",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_066_grao_mostarda",
+      "ref": "Mateus 13:32",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_067_tesouro_escondido",
+      "ref": "Mateus 13:44",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_068_perola_grande_valor",
+      "ref": "Mateus 13:46",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_069_servo_impiedoso",
+      "ref": "Mateus 18:33",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_070_casa_sobre_rocha",
+      "ref": "Mateus 7:24",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_071_trabalhadores_vinha",
+      "ref": "Mateus 20:16",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_072_dez_virgens",
+      "ref": "Mateus 25:13",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_073_parabola_talentos",
+      "ref": "Mateus 25:21",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_074_rico_insensato",
+      "ref": "Lucas 12:15",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_075_fariseu_publicano",
+      "ref": "Lucas 18:14",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_076_juiz_injusto_viuva",
+      "ref": "Lucas 18:1",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_077_amigo_meia_noite",
+      "ref": "Lucas 11:9",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_078_servo_fiel_infiel",
+      "ref": "Lucas 12:48",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_079_maior_mandamento",
+      "ref": "Mateus 22:37–39",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_080_pai_nosso",
+      "ref": "Mateus 6:9–10",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_081_deus_e_amor",
+      "ref": "1 João 4:8",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_082_amar_o_proximo",
+      "ref": "Mateus 22:39",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_083_perdoar_uns_aos_outros",
+      "ref": "Efésios 4:32",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_084_importancia_oracao",
+      "ref": "1 Tessalonicenses 5:17",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_085_confiar_em_deus",
+      "ref": "Provérbios 3:5–6",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_086_nao_tenha_medo",
+      "ref": "Josué 1:9",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_087_verdadeira_amizade",
+      "ref": "Provérbios 17:17",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_088_obedecer_aos_pais",
+      "ref": "Efésios 6:1–2",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_089_falar_a_verdade",
+      "ref": "Efésios 4:25",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_090_ser_bondoso",
+      "ref": "Provérbios 3:3",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_091_importancia_da_gratidao",
+      "ref": "1 Tessalonicenses 5:18",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_092_fruto_do_espirito",
+      "ref": "Gálatas 5:22–23",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_093_armadura_de_deus",
+      "ref": "Efésios 6:11",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_094_deus_cuida_de_nos",
+      "ref": "Mateus 6:33",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_095_ser_luz_do_mundo",
+      "ref": "Mateus 5:16",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_096_importancia_de_compartilhar",
+      "ref": "Atos 20:35",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_097_ter_coracao_humilde",
+      "ref": "Filipenses 2:3",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_098_fazer_o_bem_sem_desistir",
+      "ref": "Gálatas 6:9",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_099_usar_bem_as_palavras",
+      "ref": "Efésios 4:29",
+      "status": "error",
+      "reason": "fetch failed"
+    },
+    {
+      "id": "msg_100_deus_nos_criou_com_proposito",
+      "ref": "Salmos 139:14",
+      "status": "error",
+      "reason": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+# REVISÃO BÍBLICA AUTOMÁTICA — app vs Almeida 1911 (PD)
+
+> **NÃO é revisão teológica humana**; não verifica hebraico/grego original; não aprova; `needs_review`. App usa versículo renderizado de `almeida1911` com fallback; este relatório cruza `versiculo.texto`+`versiculo.ref`.
+
+## Resumo
+- histórias: **100**
+- `versiculo.ref` encontrada no 1911: **100**; não-encontrada: **0**
+- texto app == canônico 1911 (normalizado): **5**; mismatch: **95**
+- app versículo truncado (`...`): **6**
+- referência da história ≠ referência do versículo: **89**
+- quiz com `resposta_correta` inválida/`opcoes` insuficiente: **0**
+- `caca_palavras` ≠ 5: **0**
+
+## `atividades`
+- `converterBibliotecaParaAula` usa `TEMAS_PADRAO.davi.atividades` em toda história; não é `atividades_pedagogicas` própria. (revisar)
+
+## `versiculo.ref` NÃO encontrada no 1911 (revisar mapping/ref)
+
+
+## Mismatch texto app vs canônico 1911 (revisar; app pode estar truncado/outra translation)
+- `msg_001_criacao_mundo` `Gênesis 1:1`
+  - app: No princípio criou Deus os céus e a terra.
+  - 1911: No principio creou Deus os céus e a terra.
+- `msg_002_adao_eva_eden` `Gênesis 2:15`
+  - app: Tomou, pois, o Senhor Deus o homem e o pôs no jardim do Éden para o lavrar e o guardar.
+  - 1911: E tomou o Senhor Deus o homem, e o poz no jardim do Eden para o lavrar e o guardar.
+- `msg_003_noe_arca` `Gênesis 6:9`
+  - app: Noé era homem justo e íntegro entre os seus contemporâneos; Noé andava com Deus.
+  - 1911: Estas são as gerações de Noé: Noé era varão justo e recto em suas gerações: Noé andava com Deus
+- `msg_005_chamado_abraao` `Gênesis 12:2`
+  - app: E far-te-ei uma grande nação, e abençoar-te-ei, e engrandecerei o teu nome; e tu serás uma bênção.
+  - 1911: E far-te-hei uma grande nação, e abençoar-te-hei, e engrandecerei o teu nome; e tu serás uma benção.
+- `msg_006_promessa_abraao` `Gênesis 15:6`
+  - app: E creu ele no Senhor, e imputou-lhe isto por justiça.
+  - 1911: E creu elle no Senhor, e imputou-lhe isto por justiça.
+- `msg_007_abraao_isaque` `Gênesis 22:14`
+  - app: E chamou Abraão o nome daquele lugar: o Senhor proverá; donde se diz até ao dia de hoje: No monte do Senhor se proverá.
+  - 1911: E chamou Abrahão o nome d'aquelle logar, o Senhor proverá; d'onde se diz até ao dia de hoje: No monte do Senhor se proverá.
+- `msg_008_jaco_escada` `Gênesis 28:15`
+  - app: Eis que estou contigo, e te guardarei por onde quer que fores... não te deixarei.
+  - 1911: E eis que estou comtigo, e te guardarei por onde quer que fores, e te farei tornar a esta terra: porque te não deixarei, até que te haja feito o que te tenho dito.
+- `msg_009_jose_tunica` `Jeremias 29:11`
+  - app: Porque eu bem sei os pensamentos que tenho a vosso respeito, diz o Senhor; pensamentos de paz e não de mal, para vos dar um fim e uma esperança.
+  - 1911: Porque eu bem sei os pensamentos que eu penso de vós, diz o Senhor; pensamentos de paz, e não de mal, para vos dar o fim que esperaes.
+- `msg_010_jose_perdao` `Gênesis 50:20`
+  - app: Vós bem intentastes mal contra mim; porém Deus o intentou para bem, para fazer como se vê neste dia, para conservar muita gente com vida.
+  - 1911: Vós bem intentastes mal contra mim, porém Deus o intentou para bem, para fazer como está n'este dia, para conservar em vida a um povo grande:
+- `msg_011_nascimento_moises` `Salmos 121:7`
+  - app: O Senhor te guardará de todo o mal; guardará a tua alma.
+  - 1911: O Senhor te guardará de todo o mal: guardará a tua alma.
+- `msg_012_sarca_ardente` `Êxodo 3:5`
+  - app: E disse: Não te chegues para cá; tira os teus sapatos de teus pés; porque o lugar em que tu estás é terra santa.
+  - 1911: E disse: Não te chegues para cá: tira os teus sapatos de teus pés; porque o logar em que tu estás é terra sancta.
+- `msg_013_libertacao_egito` `Êxodo 6:6`
+  - app: Eu sou o Senhor, e vos tirarei de debaixo das cargas dos egípcios, e vos livrarei da sua servidão.
+  - 1911: Portanto dize aos filhos de Israel: Eu sou o Senhor, e vos tirarei de debaixo das cargas dos egypcios, e vos resgatarei com braço estendido e com juizos grandes.
+- `msg_014_mar_vermelho` `Êxodo 14:14`
+  - app: O Senhor pelejará por vós, e vós vos calareis.
+  - 1911: O Senhor pelejará por vós, e vos calareis.
+- `msg_015_deus_envia_mana` `Mateus 6:11`
+  - app: O pão nosso de cada dia dá-nos hoje.
+  - 1911: O pão nosso de cada dia nos dá hoje;
+- `msg_016_dez_mandamentos` `Salmos 119:105`
+  - app: Lâmpada para os meus pés é tua palavra e luz, para o meu caminho.
+  - 1911: A tua palavra é uma lampada para os meus pés e uma luz para o meu caminho.
+- `msg_017_queda_jerico` `Hebreus 11:30`
+  - app: Pela fé caíram os muros de Jericó, sendo rodeados durante sete dias.
+  - 1911: Pela fé cairam os muros de Jericó, sendo sitiados durante sete dias.
+- `msg_018_gideao_300` `Zacarias 4:6`
+  - app: Não por força nem por violência, mas sim pelo meu Espírito, diz o Senhor dos Exércitos.
+  - 1911: E respondeu, e me fallou, dizendo: Esta é a palavra do Senhor a Zorobabel, dizendo: Não por força nem por violencia, mas sim pelo meu Espirito, diz o Senhor dos Exercitos.
+- `msg_019_sansao_forca` `Filipenses 4:13`
+  - app: Posso todas as coisas naquele que me fortalece.
+  - 1911: Posso todas as coisas n'aquelle que me fortalece.
+- `msg_020_rute_noemi` `Rute 1:16`
+  - app: Disse, porém, Rute: Não me instes para que te abandone... porque aonde quer que tu fores irei eu, e onde quer que pousares, ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus.
+  - 1911: Disse porém Ruth: Não me instes para que te deixe, e me torne de detraz de ti; porque aonde quer que tu fores irei eu, e onde quer que pousares á noite ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus
+- `msg_021_samuel_voz_deus` `1 Samuel 3:10`
+  - app: Então veio o Senhor, e pôs-se ali, e chamou como das outras vezes: Samuel, Samuel! E disse Samuel: Fala, pois o teu servo ouve.
+  - 1911: Então veiu o Senhor, e poz-se ali, e chamou como das outras vezes: Samuel, Samuel. E disse Samuel: Falla, porque o teu servo ouve.
+- `msg_022_davi_golias` `1 Samuel 17:45`
+  - app: Davi, porém, disse ao filisteu: Tu vens a mim com espada, e com lança, e com escudo; porém eu venho a ti em nome do Senhor dos Exércitos.
+  - 1911: David porém disse ao philisteo: Tu vens a mim com espada, e com lança, e com escudo; porém eu venho a ti em nome do Senhor dos exercitos, o Deus dos exercitos de Israel, a quem tens affrontado.
+- `msg_023_davi_jonatas` `Provérbios 17:17`
+  - app: Em todo o tempo ama o amigo e para a hora da angústia nasce o irmão.
+  - 1911: Em todo o tempo ama o amigo; e para a angustia nasce o irmão.
+- `msg_024_davi_escolhido` `1 Samuel 16:7`
+  - app: Porque o Senhor não vê como vê o homem, pois o homem vê o que está diante dos olhos, porém o Senhor olha para o coração.
+  - 1911: Porém o Senhor disse a Samuel: Não attentes para a sua apparencia, nem para a altura da sua estatura, porque o tenho rejeitado, porque o Senhor não vê como vê o homem, pois o homem vê o que está diante dos olhos, porém o Senhor olha para o coração
+- `msg_025_salomao_sabedoria` `Tiago 1:5`
+  - app: E, se algum de vós tem falta de sabedoria, peça-a a Deus, que a todos dá liberalmente, e o não lança em rosto, e ser-lhe-á dada.
+  - 1911: E, se algum de vós tem falta de sabedoria, peça-a a Deus, que a todos dá liberalmente, e o não lança em rosto, e ser-lhe-ha dada
+- `msg_027_elias_viuva_sarepta` `1 Reis 17:14`
+  - app: Porque assim diz o Senhor Deus de Israel: A farinha da panela não se acabará, e o azeite da botija não faltará.
+  - 1911: Porque assim diz o Senhor Deus de Israel: A farinha da panella não se acabará, e o azeite da botija não faltará, até ao dia em que o Senhor dê chuva sobre a terra
+- `msg_028_daniel_cova_leoes` `Daniel 6:22`
+  - app: O meu Deus enviou o seu anjo, e fechou a boca dos leões, para que não me fizessem dano.
+  - 1911: O meu Deus enviou o seu anjo, e fechou a bocca dos leões, para que não me fizessem damno, porque foi achada em mim innocencia diante d'elle; e tambem contra ti, ó rei, não tenho commettido delicto algum.
+- `msg_029_fornalha_ardente` `Isaías 43:2`
+  - app: Quando passares pelo fogo, não te queimarás, nem a chama arderá em ti.
+  - 1911: Quando passares pelas aguas estarei comtigo, e quando pelos rios, não te submergirão: quando passares pelo fogo, não te queimarás, nem a chamma arderá em ti.
+- `msg_030_ester_salva_povo` `Ester 4:14`
+  - app: E quem sabe se para tal tempo como este chegaste a este reino?
+  - 1911: Porque, se de todo te calares n'este tempo, soccorro e livramento d'outra parte sairá para os judeos, mas tu e a casa de teu pae perecereis: e quem sabe se para tal tempo como este chegaste a este reino?
+- `msg_031_anuncio_jesus` `Lucas 1:37`
+  - app: Porque para Deus nada é impossível.
+  - 1911: Porque para Deus nada será impossivel.
+- `msg_032_nascimento_jesus` `Lucas 2:11`
+  - app: Pois, na cidade de Davi, vos nasceu hoje o Salvador, que é Cristo, o Senhor.
+  - 1911: Que hoje, na cidade de David, vos nasceu o Salvador, que é Christo, o Senhor.
+- `msg_033_magos_visitam_jesus` `Mateus 2:11`
+  - app: E, entrando na casa, acharam o menino com Maria sua mãe e, prostrando-se, o adoraram; e abrindo os seus tesouros, ofertaram-lhe dádivas: ouro, incenso e mirra.
+  - 1911: E, entrando na casa, acharam o menino com Maria sua mãe, e, prostrando-se, o adoraram; e, abrindo os seus thesouros, lhe offertaram dadivas: oiro, incenso e myrrha.
+- `msg_036_jesus_vence_tentacao` `Mateus 4:4`
+  - app: Ele, porém, respondendo, disse: Está escrito: Nem só de pão viverá o homem, mas de toda a palavra que sai da boca de Deus.
+  - 1911: Elle, porém, respondendo, disse: Está escripto: Nem só de pão viverá o homem, mas de toda a palavra que sae da bocca de Deus
+- `msg_038_bodas_cana` `João 2:5`
+  - app: Sua mãe disse aos serventes: Fazei tudo quanto ele vos disser.
+  - 1911: Sua mãe disse aos serventes: Fazei tudo quanto elle vos disser.
+- `msg_039_jesus_nicodemos` `João 3:16`
+  - app: Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.
+  - 1911: Porque Deus amou o mundo de tal maneira, que deu o seu Filho unigenito, para que todo aquelle que n'elle crê não pereça, mas tenha a vida eterna.
+- `msg_040_mulher_samaritana` `João 4:14`
+  - app: Mas aquele que beber da água que eu lhe der nunca terá sede, porque a água que eu lhe der se fará nele uma fonte de água que salte para a vida eterna.
+  - 1911: Mas aquelle que beber da agua que eu lhe der nunca terá sêde, porque a agua que eu lhe der se fará n'elle uma fonte d'agua que salte para a vida eterna.
+- `msg_041_pesca_maravilhosa` `Lucas 5:5`
+  - app: E, respondendo Simão, disse-lhe: Mestre, havendo trabalhado toda a noite, nada apanhamos; mas, sobre a tua palavra, lançarei a rede.
+  - 1911: E, respondendo Simão, disse-lhe: Mestre, havendo trabalhado toda a noite, nada apanhámos; mas, sobre tua palavra, lançarei a rede.
+- `msg_042_cura_paralitico` `Marcos 2:11`
+  - app: A ti te digo: Levanta-te, toma o teu leito, e vai para tua casa.
+  - 1911: A ti te digo: Levanta-te, e toma o teu leito, e vae para tua casa.
+- `msg_043_jesus_acalma_tempestade` `Marcos 4:39`
+  - app: E ele, despertando, repreendeu o vento, e disse ao mar: Cala-te, aquieta-te. E o vento se aquietou, e houve grande bonança.
+  - 1911: E elle, despertando, reprehendeu o vento, e disse ao mar: Cala-te, aquieta-te. E o vento se aquietou, e houve grande bonança.
+- `msg_044_multiplicacao_paes` `João 6:35`
+  - app: E Jesus lhes disse: Eu sou o pão da vida; aquele que vem a mim não terá fome.
+  - 1911: E Jesus lhes disse: Eu sou o pão da vida; aquelle que vem a mim não terá fome, e quem crê em mim nunca terá sêde
+- `msg_045_jesus_anda_aguas` `Mateus 14:27`
+  - app: Mas Jesus imediatamente lhes falou, dizendo: Tende bom ânimo, sou eu; não temais.
+  - 1911: Jesus, porém, lhes fallou logo, dizendo: Tende bom animo, sou eu, não tenhaes medo.
+- `msg_046_cura_bartimeu` `Marcos 10:52`
+  - app: E Jesus lhe disse: Vai, a tua fé te salvou. E logo viu, e seguia a Jesus pelo caminho.
+  - 1911: E Jesus lhe disse: Vae, a tua fé te salvou. E logo viu, e seguiu a Jesus pelo caminho.
+- `msg_047_dez_leprosos` `Lucas 17:17-18`
+  - app: E, respondendo Jesus, disse: Não foram dez os limpos? E onde estão os nove? Não houve quem voltasse para dar glória a Deus senão este estrangeiro?
+  - 1911: E, respondendo Jesus, disse: Não foram dez os limpos? E onde estão os nove?
+- `msg_048_ressurreicao_lazaro` `João 11:25`
+  - app: Disse-lhe Jesus: Eu sou a ressurreição e a vida; quem crê em mim, ainda que esteja morto, viverá.
+  - 1911: Disse-lhe Jesus: Eu sou a resurreição e a vida; quem crê em mim, ainda que esteja morto, viverá;
+- `msg_049_zaqueu_encontra_jesus` `Lucas 19:10`
+  - app: Porque o Filho do homem veio buscar e salvar o que se havia perdido.
+  - 1911: Porque o Filho do homem veiu buscar e salvar o que se havia perdido.
+- `msg_050_jesus_recebe_criancas` `Marcos 10:14`
+  - app: Jesus, porém, vendo isto, indignou-se, e disse-lhes: Deixai vir a mim os pequeninos, e não os impeçais; porque dos tais é o reino de Deus.
+  - 1911: Jesus, porém, vendo isto, indignou-se, e disse-lhes: Deixae vir os meninos a mim, e não os empeçaes; porque dos taes é o reino de Deus.
+- `msg_051_entrada_triunfal` `Mateus 21:9`
+  - app: Hosana ao Filho de Davi! Bendito o que vem em nome do Senhor! Hosana nas alturas!
+  - 1911: E a multidão que ia adeante, e a que seguia, clamava, dizendo: Hosanna ao Filho de David; bemdito o que vem em nome do Senhor: Hosanna nas alturas.
+- `msg_052_ultima_ceia` `Lucas 22:19`
+  - app: E, tomando o pão, e havendo dado graças, partiu-o, e deu-lho, dizendo: Isto é o meu corpo, que por vós é dado; fazei isto em memória de mim.
+  - 1911: E, tomando o pão, e havendo dado graças, partiu-o, e deu-lh'o, dizendo: Isto é o meu corpo, que por vós é dado; fazei isto em memoria de mim.
+- `msg_053_jesus_getsemani` `Mateus 26:39`
+  - app: Meu Pai, se é possível, passe de mim este cálice; todavia, não seja como eu quero, mas como tu queres.
+  - 1911: E, indo um pouco mais para diante, prostrou-se sobre o seu rosto, orando e dizendo: Meu Pae, se é possivel, passe de mim este calix; porém, não como eu quero, mas como tu queres.
+- `msg_054_morte_cruz` `Lucas 23:34`
+  - app: Pai, perdoa-lhes, porque não sabem o que fazem.
+  - 1911: E dizia Jesus: Pae, perdôa-lhes, porque não sabem o que fazem. E, repartindo os seus vestidos, lançaram sortes.
+- `msg_055_ressurreicao_jesus` `Lucas 24:6`
+  - app: Não está aqui, mas ressuscitou.
+  - 1911: Não está aqui, porém já resuscitou. Lembrae-vos como vos fallou, estando ainda na Galilea,
+- `msg_056_jesus_aparece_discipulos` `João 20:29`
+  - app: Disse-lhe Jesus: Porque me viste, Tomé, creste; bem-aventurados os que não viram e creram.
+  - 1911: Disse-lhe Jesus: Porque me viste, Thomé, creste; bemaventurados os que não viram, e creram.
+- `msg_057_grande_comissao` `Mateus 28:19–20`
+  - app: Portanto ide, fazei discípulos de todas as nações... E eis que eu estou convosco todos os dias, até a consumação dos séculos.
+  - 1911: Portanto ide, ensinae todas as nações, baptizando-as em nome do Pae, e do Filho e do Espirito Sancto;
+- `msg_058_ascensao_jesus` `Atos 1:11`
+  - app: Esse Jesus, que dentre vós foi elevado ao céu, há de vir assim como para o céu o vistes ir.
+  - 1911: Os quaes então disseram: Varões galileos, porque estaes olhando para o céu? Esse Jesus, que d'entre vós foi recebido acima no céu, ha de vir assim como para o céu o vistes ir.
+- `msg_059_pentecostes_espirito_santo` `Atos 2:4`
+  - app: E todos foram cheios do Espírito Santo, e começaram a falar noutras línguas, conforme o Espírito Santo lhes concedia que falassem.
+  - 1911: E todos foram cheios do Espirito Sancto, e começaram a fallar n'outras linguas, conforme o Espirito Sancto lhes concedia que fallassem.
+- `msg_060_paulo_silas_prisao` `Atos 16:31`
+  - app: Crê no Senhor Jesus Cristo e serás salvo, tu e a tua casa.
+  - 1911: E elles disseram: Crê no Senhor Jesus Christo, e serás salvo, tu e a tua casa.
+- `msg_061_bom_samaritano` `Lucas 10:27`
+  - app: Amarás ao Senhor teu Deus de todo o teu coração... e ao teu próximo como a ti mesmo.
+  - 1911: E, respondendo elle, disse: Amarás ao Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todas as tuas forças, e de todo o teu entendimento; e ao teu proximo como a ti mesmo.
+- `msg_062_ovelha_perdida` `Lucas 15:7`
+  - app: Digo-vos que assim haverá alegria no céu por um pecador que se arrepende, mais do que por noventa e nove justos que não necessitam de arrependimento.
+  - 1911: Digo-vos que assim haverá mais alegria no céu sobre um peccador que se arrependa do que sobre noventa e nove justos que não necessitam de arrependimento.
+- `msg_063_moeda_perdida` `Lucas 15:10`
+  - app: Assim vos digo que há alegria diante dos anjos de Deus por um pecador que se arrepende.
+  - 1911: Assim vos digo que ha alegria diante dos anjos de Deus sobre um peccador que se arrepende.
+- `msg_064_filho_prodigo` `Lucas 15:24`
+  - app: Porque este meu filho estava morto, e reviveu; tinha-se perdido, e foi achado. E começaram a alegrar-se.
+  - 1911: Porque este meu filho era morto, e reviveu, tinha-se perdido, e é achado. E começaram a alegrar-se.
+- `msg_065_o_semeador` `Mateus 13:23`
+  - app: Mas o que foi semeado em boa terra é o que ouve e compreende a palavra; e dá fruto, e um produz cem, outro sessenta, e outro trinta.
+  - 1911: Mas o que foi semeado em boa terra é o que ouve e comprehende a palavra; e dá fructo, e um produz cem, outro sessenta, e outro trinta.
+
+## Referência história ≠ versículo (revisar; muitos temáticos OK)
+- `msg_001_criacao_mundo` hist=`Gênesis 1–2` verso=`Gênesis 1:1`
+- `msg_002_adao_eva_eden` hist=`Gênesis 2–3` verso=`Gênesis 2:15`
+- `msg_003_noe_arca` hist=`Gênesis 6–9` verso=`Gênesis 6:9`
+- `msg_004_torre_babel` hist=`Gênesis 11:1–9` verso=`Provérbios 16:18`
+- `msg_005_chamado_abraao` hist=`Gênesis 12:1–9` verso=`Gênesis 12:2`
+- `msg_006_promessa_abraao` hist=`Gênesis 15; 17` verso=`Gênesis 15:6`
+- `msg_007_abraao_isaque` hist=`Gênesis 22:1–19` verso=`Gênesis 22:14`
+- `msg_008_jaco_escada` hist=`Gênesis 28:10–22` verso=`Gênesis 28:15`
+- `msg_009_jose_tunica` hist=`Gênesis 37` verso=`Jeremias 29:11`
+- `msg_010_jose_perdao` hist=`Gênesis 45; 50:15–21` verso=`Gênesis 50:20`
+- `msg_011_nascimento_moises` hist=`Êxodo 2:1–10` verso=`Salmos 121:7`
+- `msg_012_sarca_ardente` hist=`Êxodo 3` verso=`Êxodo 3:5`
+- `msg_013_libertacao_egito` hist=`Êxodo 5–12` verso=`Êxodo 6:6`
+- `msg_014_mar_vermelho` hist=`Êxodo 14` verso=`Êxodo 14:14`
+- `msg_015_deus_envia_mana` hist=`Êxodo 16` verso=`Mateus 6:11`
+- `msg_016_dez_mandamentos` hist=`Êxodo 20:1–17; 31:18` verso=`Salmos 119:105`
+- `msg_017_queda_jerico` hist=`Josué 6` verso=`Hebreus 11:30`
+- `msg_018_gideao_300` hist=`Juízes 6–7` verso=`Zacarias 4:6`
+- `msg_019_sansao_forca` hist=`Juízes 13–16` verso=`Filipenses 4:13`
+- `msg_020_rute_noemi` hist=`Rute 1–4` verso=`Rute 1:16`
+- `msg_021_samuel_voz_deus` hist=`1 Samuel 3` verso=`1 Samuel 3:10`
+- `msg_022_davi_golias` hist=`1 Samuel 17` verso=`1 Samuel 17:45`
+- `msg_023_davi_jonatas` hist=`1 Samuel 18–20` verso=`Provérbios 17:17`
+- `msg_024_davi_escolhido` hist=`1 Samuel 16:1–13` verso=`1 Samuel 16:7`
+- `msg_025_salomao_sabedoria` hist=`1 Reis 3:3–28` verso=`Tiago 1:5`
+- `msg_026_elias_profetas_baal` hist=`1 Reis 18:20–39` verso=`1 Reis 18:39`
+- `msg_027_elias_viuva_sarepta` hist=`1 Reis 17:8–24` verso=`1 Reis 17:14`
+- `msg_028_daniel_cova_leoes` hist=`Daniel 6` verso=`Daniel 6:22`
+- `msg_029_fornalha_ardente` hist=`Daniel 3` verso=`Isaías 43:2`
+- `msg_030_ester_salva_povo` hist=`Ester 4–8` verso=`Ester 4:14`
+- `msg_031_anuncio_jesus` hist=`Lucas 1:26–38` verso=`Lucas 1:37`
+- `msg_032_nascimento_jesus` hist=`Lucas 2:1–20` verso=`Lucas 2:11`
+- `msg_033_magos_visitam_jesus` hist=`Mateus 2:1–12` verso=`Mateus 2:11`
+- `msg_034_jesus_templo_12anos` hist=`Lucas 2:41–52` verso=`Lucas 2:52`
+- `msg_035_batismo_jesus` hist=`Mateus 3:13–17` verso=`Mateus 3:17`
+- `msg_036_jesus_vence_tentacao` hist=`Mateus 4:1–11` verso=`Mateus 4:4`
+- `msg_037_chamado_discipulos` hist=`Mateus 4:18–22` verso=`Mateus 4:19`
+- `msg_038_bodas_cana` hist=`João 2:1–11` verso=`João 2:5`
+- `msg_039_jesus_nicodemos` hist=`João 3:1–21` verso=`João 3:16`
+- `msg_040_mulher_samaritana` hist=`João 4:1–30` verso=`João 4:14`
+- `msg_041_pesca_maravilhosa` hist=`Lucas 5:1–11` verso=`Lucas 5:5`
+- `msg_042_cura_paralitico` hist=`Marcos 2:1–12` verso=`Marcos 2:11`
+- `msg_043_jesus_acalma_tempestade` hist=`Marcos 4:35–41` verso=`Marcos 4:39`
+- `msg_044_multiplicacao_paes` hist=`João 6:1–14` verso=`João 6:35`
+- `msg_045_jesus_anda_aguas` hist=`Mateus 14:22–33` verso=`Mateus 14:27`
+- `msg_046_cura_bartimeu` hist=`Marcos 10:46–52` verso=`Marcos 10:52`
+- `msg_047_dez_leprosos` hist=`Lucas 17:11–19` verso=`Lucas 17:17-18`
+- `msg_048_ressurreicao_lazaro` hist=`João 11:1–44` verso=`João 11:25`
+- `msg_049_zaqueu_encontra_jesus` hist=`Lucas 19:1–10` verso=`Lucas 19:10`
+- `msg_050_jesus_recebe_criancas` hist=`Marcos 10:13–16` verso=`Marcos 10:14`
+- `msg_051_entrada_triunfal` hist=`Mateus 21:1–11` verso=`Mateus 21:9`
+- `msg_052_ultima_ceia` hist=`Lucas 22:14–20` verso=`Lucas 22:19`
+- `msg_053_jesus_getsemani` hist=`Mateus 26:36–46` verso=`Mateus 26:39`
+- `msg_054_morte_cruz` hist=`Lucas 23:26–49` verso=`Lucas 23:34`
+- `msg_055_ressurreicao_jesus` hist=`Lucas 24:1–12` verso=`Lucas 24:6`
+- `msg_056_jesus_aparece_discipulos` hist=`João 20:19–29` verso=`João 20:29`
+- `msg_057_grande_comissao` hist=`Mateus 28:16–20` verso=`Mateus 28:19–20`
+- `msg_058_ascensao_jesus` hist=`Atos 1:1–11` verso=`Atos 1:11`
+- `msg_059_pentecostes_espirito_santo` hist=`Atos 2:1–13` verso=`Atos 2:4`
+- `msg_060_paulo_silas_prisao` hist=`Atos 16:16–34` verso=`Atos 16:31`
+- `msg_061_bom_samaritano` hist=`Lucas 10:25–37` verso=`Lucas 10:27`
+- `msg_062_ovelha_perdida` hist=`Lucas 15:1–7` verso=`Lucas 15:7`
+- `msg_063_moeda_perdida` hist=`Lucas 15:8–10` verso=`Lucas 15:10`
+- `msg_064_filho_prodigo` hist=`Lucas 15:11–32` verso=`Lucas 15:24`
+- `msg_065_o_semeador` hist=`Mateus 13:1–23` verso=`Mateus 13:23`
+- `msg_066_grao_mostarda` hist=`Mateus 13:31–32` verso=`Mateus 13:32`
+- `msg_068_perola_grande_valor` hist=`Mateus 13:45–46` verso=`Mateus 13:46`
+- `msg_069_servo_impiedoso` hist=`Mateus 18:21–35` verso=`Mateus 18:33`
+- `msg_070_casa_sobre_rocha` hist=`Mateus 7:24–27` verso=`Mateus 7:24`
+- `msg_071_trabalhadores_vinha` hist=`Mateus 20:1–16` verso=`Mateus 20:16`
+- `msg_072_dez_virgens` hist=`Mateus 25:1–13` verso=`Mateus 25:13`
+- `msg_073_parabola_talentos` hist=`Mateus 25:14–30` verso=`Mateus 25:21`
+- `msg_074_rico_insensato` hist=`Lucas 12:13–21` verso=`Lucas 12:15`
+- `msg_075_fariseu_publicano` hist=`Lucas 18:9–14` verso=`Lucas 18:14`
+- `msg_076_juiz_injusto_viuva` hist=`Lucas 18:1–8` verso=`Lucas 18:1`
+- `msg_077_amigo_meia_noite` hist=`Lucas 11:5–13` verso=`Lucas 11:9`
+- `msg_078_servo_fiel_infiel` hist=`Lucas 12:35–48` verso=`Lucas 12:48`
+- `msg_079_maior_mandamento` hist=`Mateus 22:34–40` verso=`Mateus 22:37–39`
+- `msg_080_pai_nosso` hist=`Mateus 6:9–13` verso=`Mateus 6:9–10`
+- `msg_081_deus_e_amor` hist=`1 João 4:7–12` verso=`1 João 4:8`
+- `msg_088_obedecer_aos_pais` hist=`Efésios 6:1–3` verso=`Efésios 6:1–2`
+- `msg_090_ser_bondoso` hist=`Efésios 4:32` verso=`Provérbios 3:3`
+- `msg_093_armadura_de_deus` hist=`Efésios 6:10–18` verso=`Efésios 6:11`
+- `msg_094_deus_cuida_de_nos` hist=`Mateus 6:25–34` verso=`Mateus 6:33`
+- `msg_095_ser_luz_do_mundo` hist=`Mateus 5:14–16` verso=`Mateus 5:16`
+- `msg_097_ter_coracao_humilde` hist=`Filipenses 2:3–5` verso=`Filipenses 2:3`
+- `msg_098_fazer_o_bem_sem_desistir` hist=`Gálatas 6:9–10` verso=`Gálatas 6:9`
+- `msg_099_usar_bem_as_palavras` hist=`Provérbios 15:1; Efésios 4:29` verso=`Efésios 4:29`
+- `msg_100_deus_nos_criou_com_proposito` hist=`Salmos 139:13–16` verso=`Salmos 139:14`
+
+## Quiz inválido
+- nenhum
+
+## caca_palavras ≠ 5
+- nenhum

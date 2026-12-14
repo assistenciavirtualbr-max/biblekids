@@ -12,7 +12,7 @@ A aplicação conta com um seletor instantâneo de idioma no cabeçalho com supo
 - 🇪🇸 **Espanhol (Español - América Latina e Espanha)**
 - 🇫🇷 **Francês (Français - França, Canadá e África francófona)**
 
-Ao trocar de idioma, **toda a interface, as histórias adaptadas para 3 faixas etárias, os versículos de ouro, as aplicações cotidianas, as orações, o caça-palavras de 5 palavras, o quiz com feedback imediato, o desafio da semana e as exportações (PDF/DOCX)** são traduzidos instantaneamente.
+Ao trocar de idioma, **toda a interface, as histórias adaptadas para 3 faixas etárias, os versículos de ouro, as aplicações cotidianas, as orações, o caça-palavras 10x10 com 5 palavras, o quiz com feedback imediato, o desafio da semana e as exportações (PDF/DOCX)** são traduzidos instantaneamente.
 
 ---
 
@@ -22,7 +22,7 @@ O educador pode criar a aula de duas formas simples e intuitivas:
 1. **📖 Indicação do Versículo / Referência:** Digite o livro, capítulo e versículo (ex: *João 6:1-14*, *Salmo 23*, *Mateus 19:14*, *Genesis 1:1*).
 2. **✍️ Texto Escrito do Versículo:** Cole ou digite o texto do versículo (ex: *"Porque Deus amou o mundo de tal maneira..."*, *"O Senhor é o meu pastor e nada me faltará"*, *"Car Dieu a tant aimé le monde..."*, *"Jehová es mi pastor; nada me faltará"*).
 
-O sistema detecta automaticamente o tema bíblico, mapeia para as histórias completas ou cria uma aula inédita estruturada pedagogicamente!
+O sistema detecta automaticamente o tema bíblico e mapeia para as **histórias completas do catálogo curado (100+)**. **Não** cria história inédita nem gera imagem: se não encontrar, avisa para escolher uma história disponível.
 
 ---
 
@@ -34,13 +34,10 @@ Para cada lição bíblica, o aplicativo reúne duas imagens coordenadas:
 2. **🖍️ Desenho para Colorir (Pure Black & White Line Art):**
    - A mesma cena correspondente em contorno preto sólido, fundo 100% branco, zero cinzas, zero sombras, perfeito para lápis de cor e giz de cera.
 
-### Ferramentas Integradas do Estúdio:
-- ⚡ **Gerar Imagem com IA (1 Clique):** Criação direta em alta definição via IA integrada.
-- 🔄 **Nova Variação:** Gera uma nova versão mudando a semente criativa.
-- 📁 **Enviar Minha Imagem / Upload Local:** Permite ao professor carregar qualquer imagem ou desenho do próprio computador.
-- 🖌️ **Acentuar Traço P&B (Filtro Canvas):** Converte e limpa qualquer imagem para contorno preto e branco puro diretamente no navegador.
-- 📋 **Copiar Prompt Mestre Otimizado:** Prompts prontos para Midjourney, ChatGPT/DALL-E 3, Leonardo AI ou Bing.
-- ⬇️ **Baixar Imagens em Alta Resolução:** Download individual das artes para uso em projeção ou impressão.
+### O que o app faz com as imagens:
+- **Sem geração de imagem:** nada de IA, API externa ou Pollinations; as imagens são **pré-geradas** e **embarcadas**.
+- **Imagens prontas por história:** par ilustração + para-colorir (e storyboard quando disponível); `mapaImagensLocais` complementa por palavra-chave; **fallback local** quando falta arquivo (ver `MISSING_IMAGES.md`).
+- ⬇️ **Baixar imagem:** download individual das artes para projeção/impressão.
 
 ---
 
@@ -50,7 +47,7 @@ Para cada lição bíblica, o aplicativo reúne duas imagens coordenadas:
 - **⭐ Versículo para Memorizar:** Citação bíblica de destaque para guardar no coração.
 - **🎯 Prática & Aplicação da Palavra:** 3 áreas da vida da criança — Em Casa (família), Na Escola (recreio) e No Coração (amizades).
 - **🙏 Oração da Criança:** Oração simples e sincera baseada no ensino da lição.
-- **🔍 Caça-Palavras Bíblico:** Grade interativa com exatamente 5 palavras-chave e botão de gabarito.
+- **🔍 Caça-Palavras Bíblico:** Grade interativa **10x10** com exatamente **5 palavras-chave** e botão de gabarito.
 - **❓ Quiz Bíblico:** 3 perguntas de múltipla escolha com gabarito imediato e feedback visual.
 - **🏆 Desafio Prático da Semana:** Cartão destacável pontilhado para a geladeira com assinatura da criança e do responsável.
 - **📋 Gabarito Oficial do Professor:** Respostas completas no rodapé para facilidade do educador.
@@ -79,14 +76,23 @@ Acesse em seu navegador: **`http://localhost:8090/`** (ou `http://localhost:8090
 
 ```
 bible-kids-generator/
-├── index.html                  # Interface semântica multilíngue com abas e seletores
-├── style.css                   # Design system infantil, responsivo e regras A4 @media print
-├── app.js                      # Motor multilíngue (PT, EN, ES, FR), estúdio de IA e exportações
-├── PROTOCOLO_E_MANUAL_EBI.md   # Manual pedagógico e diretrizes visuais da EBI
+├── index.html                  # App single-file multilíngue (PT/EN/ES/FR), CSS+JS inline; PWA
+├── manifest.webmanifest        # PWA manifest (instalável, standalone)
+├── sw.js                       # Service worker (cache + offline + update; HTTPS/localhost)
+├── LICENSE                     # Licença comercial proprietária de uso único (venda única)
+├── NOTICE.md                   # Terceiros + tradução bíblica + procedência de imagens
+├── MISSING_IMAGES.md           # Imagens referenciadas mas ausentes (182) — preencher c/ Bing
+├── data/
+│   ├── biblioteca_biblica.json # 100 histórias curadas (+ .js)
+│   ├── novas_historias.js      # 10 histórias × 4 idiomas
+│   ├── catalogo_personagens.json
+│   └── version.json            # schema/content_version + updated_at (atualização de conteúdo)
 └── assets/
     ├── html2pdf.bundle.min.js  # Gerador local de PDF A4
+    ├── html2pdf.bundle.min.js.LICENSE.txt
     ├── docx.umd.js             # Gerador local de Word (.docx)
-    └── images/                 # Banco de ilustrações 3D Pixar e Lineworks de colorir
+    ├── biblekids_logo.ico
+    └── images/                 # Ilustrações pré-geradas + Lineworks de colorir (embarcadas)
 ```
 
 ---
